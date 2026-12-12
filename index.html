@@ -1,0 +1,4473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UKPSC Mock Test Portal & Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      try {
+        if (localStorage.getItem("ukpyq_theme") === "dark")
+          document.documentElement.classList.add("dark");
+      } catch (e) {}
+    </script>
+    <style>
+      /* ---------- dark theme: generated to cover every colour utility in use ---------- */
+      html.dark .bg-amber-50 {
+        background-color: #241f14 !important;
+      }
+      html.dark .bg-emerald-100 {
+        background-color: #122a24 !important;
+      }
+      html.dark .bg-emerald-50 {
+        background-color: #122a24 !important;
+      }
+      html.dark .bg-emerald-50\/40 {
+        background-color: #122a24 !important;
+      }
+      html.dark .bg-indigo-100 {
+        background-color: #1d2a3d !important;
+      }
+      html.dark .border-indigo-200 {
+        border-color: #2b3a55 !important;
+      }
+      html.dark .bg-indigo-50\/60 {
+        background-color: #182233 !important;
+      }
+      html.dark .bg-indigo-50 {
+        background-color: #1d2a3d !important;
+      }
+      html.dark .bg-indigo-50\/40 {
+        background-color: #1d2a3d !important;
+      }
+      html.dark .bg-indigo-50\/50 {
+        background-color: #1d2a3d !important;
+      }
+      html.dark .bg-indigo-50\/70 {
+        background-color: #1d2a3d !important;
+      }
+      html.dark .bg-purple-50 {
+        background-color: #241c33 !important;
+      }
+      html.dark .bg-rose-100 {
+        background-color: #33202a !important;
+      }
+      html.dark .bg-rose-50 {
+        background-color: #33202a !important;
+      }
+      html.dark .bg-rose-50\/60 {
+        background-color: #33202a !important;
+      }
+      html.dark .bg-slate-100 {
+        background-color: #1b2534 !important;
+      }
+      html.dark .bg-slate-200 {
+        background-color: #1b2534 !important;
+      }
+      html.dark .bg-slate-50 {
+        background-color: #1b2534 !important;
+      }
+      html.dark .bg-slate-50\/60 {
+        background-color: #1b2534 !important;
+      }
+      html.dark .border-amber-400\/40 {
+        border-color: #4a3f1f !important;
+      }
+      html.dark .border-emerald-500 {
+        border-color: #1f4438 !important;
+      }
+      html.dark .border-indigo-600 {
+        border-color: #2f4056 !important;
+      }
+      html.dark .border-rose-300 {
+        border-color: #4a2f3a !important;
+      }
+      html.dark .border-rose-400 {
+        border-color: #4a2f3a !important;
+      }
+      html.dark .border-slate-300 {
+        border-color: #2a3648 !important;
+      }
+      html.dark .text-amber-600 {
+        color: #fcd34d !important;
+      }
+      html.dark .text-amber-700 {
+        color: #fcd34d !important;
+      }
+      html.dark .text-emerald-600 {
+        color: #6ee7b7 !important;
+      }
+      html.dark .text-emerald-700 {
+        color: #6ee7b7 !important;
+      }
+      html.dark .text-emerald-800 {
+        color: #6ee7b7 !important;
+      }
+      html.dark .text-emerald-900 {
+        color: #6ee7b7 !important;
+      }
+      html.dark .text-indigo-600 {
+        color: #c7d2fe !important;
+      }
+      html.dark .text-indigo-700 {
+        color: #c7d2fe !important;
+      }
+      html.dark .text-indigo-800 {
+        color: #c7d2fe !important;
+      }
+      html.dark .text-indigo-900 {
+        color: #c7d2fe !important;
+      }
+      html.dark .text-indigo-950 {
+        color: #c7d2fe !important;
+      }
+      html.dark .text-purple-600 {
+        color: #d8b4fe !important;
+      }
+      html.dark .text-purple-700 {
+        color: #d8b4fe !important;
+      }
+      html.dark .text-rose-600 {
+        color: #fda4af !important;
+      }
+      html.dark .text-rose-700 {
+        color: #fda4af !important;
+      }
+      html.dark .text-rose-800 {
+        color: #fda4af !important;
+      }
+      html.dark .text-rose-900 {
+        color: #fda4af !important;
+      }
+      html.dark .text-slate-600 {
+        color: #e2e8f0 !important;
+      }
+      html.dark .text-slate-700 {
+        color: #e2e8f0 !important;
+      }
+      html.dark .text-slate-800 {
+        color: #e2e8f0 !important;
+      }
+      html.dark .text-slate-900 {
+        color: #e2e8f0 !important;
+      }
+      html.dark body {
+        background-color: #0b1220 !important;
+        color: #cbd5e1 !important;
+      }
+      html.dark .bg-white {
+        background-color: #151d2b !important;
+      }
+      html.dark .bg-white\/70 {
+        background-color: rgba(21, 29, 43, 0.75) !important;
+      }
+      html.dark .bg-slate-50\/60 {
+        background-color: rgba(17, 26, 39, 0.6) !important;
+      }
+      html.dark .bg-slate-900\/60 {
+        background-color: rgba(2, 6, 23, 0.75) !important;
+      }
+      html.dark .bg-slate-50 {
+        background-color: #111a27 !important;
+      }
+      html.dark select,
+      html.dark input[type="text"] {
+        background-color: #151d2b !important;
+        color: #e2e8f0 !important;
+        border-color: #2a3648 !important;
+      }
+      html.dark .shadow-sm,
+      html.dark .shadow,
+      html.dark .shadow-2xl {
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.55) !important;
+      }
+      html.dark .hover\:bg-slate-50:hover {
+        background-color: #1b2534 !important;
+      }
+      html.dark .hover\:bg-slate-100:hover {
+        background-color: #1f2a3a !important;
+      }
+      html.dark .hover\:bg-rose-50:hover {
+        background-color: #33202a !important;
+      }
+      html.dark .hover\:text-slate-600:hover,
+      html.dark .hover\:text-slate-700:hover {
+        color: #e2e8f0 !important;
+      }
+    </style>
+    <!-- Chart.js CDN for Progress Tracking Graph -->
+    <script src="chart.js"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+    <style>
+    .ca-month-chip.is-on { background:#4f46e5 !important; color:#fff !important; border-color:#4f46e5 !important; }
+  </style>
+</head>
+  <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
+    <!-- Boot diagnostics: shown only if the page fails to initialise -->
+    <div
+      id="boot-error"
+      class="hidden bg-rose-600 text-white text-sm font-medium px-4 py-3 text-center"
+    ></div>
+    <!-- Header -->
+    <header class="bg-indigo-900 text-white shadow-md sticky top-0 z-50">
+      <div
+        class="max-w-7xl mx-auto px-3 py-3 flex flex-wrap justify-between items-center gap-2"
+      >
+        <div class="flex items-center gap-2 shrink-0 max-w-full">
+          <h1 class="text-base font-bold tracking-tight whitespace-nowrap shrink-0">UKPSC</h1>
+
+          <!-- Categorized Dropdown -->
+          <select
+            id="paper-select"
+            onchange="switchPaper(this.value)"
+            class="bg-indigo-800 text-white text-xs sm:text-sm font-semibold rounded-lg px-3 py-2 border border-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-400 cursor-pointer max-w-xs sm:max-w-md"
+          >
+            <!-- Group 1: Full-Length Mocks -->
+            <optgroup label="🎯 Upper PCS Full-Length Mocks">
+              <option value="paper42" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 101 GS Vision</option>
+              <option value="paper47" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 104 GS Vision</option>
+              <option value="paper48" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 105 GS Vision</option>
+              <option value="paper39" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS Mock 3 (Group)</option>
+              <option value="paper1" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2024 (150 questions)</option>
+            </optgroup>
+            <optgroup label="📘 Parikshavani Compendium (chapter-wise)">
+              <option value="paperPV" class="bg-indigo-800 text-white font-medium">PARIKSHAVANI: 17th Edition — 988 Qs, 16 chapters</option>
+            </optgroup>
+<optgroup label="🤖 AI Mocks (AI-generated, unverified)">
+              <option value="paper49" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Precision Mock (newest)</option> 
+              <option value="paper50" class="bg-indigo-800 text-white font-medium">MOCK: Uttarakhand Focus (100 UK + 50 general)</option> 
+              <option value="paper51" class="bg-indigo-800 text-white font-medium">MOCK: Precision Mock 2 (harder)</option> 
+              <option value="paper52" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 29 Nov 2026 Target (150 Qs)</option> 
+              <option value="paper53" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Pattern (150 Qs)</option>
+              <option value="paper54" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Examiner-Trap (150 Qs)</option>
+              <option value="paper55" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Commission Draft (150 Qs)</option>
+            </optgroup>
+            <optgroup label="📋 Sectional & Other Mocks">
+              <option value="paper2" class="bg-indigo-800 text-white font-medium">MOCK: Uttarakhand History (sectional)</option>
+              <option value="paper6" class="bg-indigo-800 text-white font-medium">MOCK: ARO/RO Nainital HC (200 questions)</option>
+            </optgroup>
+            <optgroup
+              label="🎯 Upper PCS Official Papers (GS)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper46"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 46: UKPSC Upper PCS Prelims 2012 (Official GS)
+              </option>
+              <option
+                value="paper41"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 41: UKPSC Upper PCS Prelims 2016 (Official GS)
+              </option>
+              <option
+                value="paper40"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 40: UKPSC Upper PCS Prelims 2021 (Official GS)
+              </option>
+              <option
+                value="paper38"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 38: UKPSC Upper PCS Prelims 2024 (Official GS)
+              </option>
+              <option
+                value="paper37"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 37: UKPSC Upper PCS Prelims 2025 (Official GS)
+              </option>
+              <option
+                value="paper56"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 56: UKPSC Upper PCS Prelims 2026 (Real Paper, Series B)
+              </option>
+            </optgroup>
+
+            <optgroup
+              label="🎯 Lower PCS Official Papers (GS)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper43"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 43: UKPSC Lower PCS Prelims 2016 (Series A)
+              </option>
+              <option
+                value="paper44"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 44: UKPSC Lower PCS Prelims 2021 (Series A)
+              </option>
+              <option
+                value="paper45"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 45: UKPSC Lower PCS Prelims 2024 (Series A)
+              </option>
+            </optgroup>
+
+            <optgroup
+              label="🧮 CSAT — Aptitude (Paper II, qualifying)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paperCSAT2026"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                CSAT Upper PCS 2026 — Aptitude (Paper II)
+              </option>
+              <option
+                value="paperCSAT2021"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                CSAT Upper PCS 2021 — Aptitude (Paper II)
+              </option>
+              <option
+                value="paperCSAT2024"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                CSAT Upper PCS 2024 — Aptitude (Paper II)
+              </option>
+              <option
+                value="paperCSAT2016"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                CSAT Upper PCS 2016 — Aptitude (Paper II)
+              </option>
+              <option
+                value="paperCSAT2012"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                CSAT Upper PCS 2012 — Aptitude (Paper II)
+              </option>
+            </optgroup>
+            <optgroup
+              label="🇮🇳 Indian GS (Subject-wise PYQs)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paperGS_history"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: History
+              </option>
+              <option
+                value="paperGS_polity"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Polity, Constitution & Governance (737 Qs)
+              </option>
+              <option
+                value="paperGS_geography"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Geography (721 Qs)
+              </option>
+              <option
+                value="paperGS_science"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Science (605 Qs)
+              </option>
+              <option
+                value="paperGS_computer"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Computer (281 Qs)
+              </option>
+              <option
+                value="paperGS_economy"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Economy (245 Qs)
+              </option>
+              <option
+                value="paperGS_environment"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Environment (165 Qs)
+              </option>
+              <option
+                value="paperGS_static"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Indian GS: Static GK & Misc (161 Qs)
+              </option>
+            </optgroup>
+            <optgroup
+              label="🏔️ Uttarakhand GS (Subject-wise PYQs)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paperUK_history"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: History (356 Qs)
+              </option>
+              <option
+                value="paperUK_geography"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Geography (272 Qs)
+              </option>
+              <option
+                value="paperUK_culture"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Culture (200 Qs)
+              </option>
+              <option
+                value="paperUK_misc"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Misc (177 Qs)
+              </option>
+              <option
+                value="paperUK_polity"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Polity (152 Qs)
+              </option>
+              <option
+                value="paperUK_forest"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Forest & Wildlife (140 Qs)
+              </option>
+              <option
+                value="paperUK_orgs"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Organisations & Institutions (74 Qs)
+              </option>
+              <option
+                value="paperUK_economy"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Economy (72 Qs)
+              </option>
+              <option
+                value="paperUK_tribes"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Tribes (60 Qs)
+              </option>
+              <option
+                value="paperUK_census"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Census (56 Qs)
+              </option>
+              <option
+                value="paperUK_agriculture"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Agriculture (38 Qs)
+              </option>
+              <option
+                value="paperUK_transport"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Transport (25 Qs)
+              </option>
+              <option
+                value="paperUK_disaster"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Disaster (22 Qs)
+              </option>
+              <option
+                value="paperUK_energy"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Energy Resources (11 Qs)
+              </option>
+              <option
+                value="paperUK_minerals"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Minerals (10 Qs)
+              </option>
+              <option
+                value="paperUK_climate"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Climate (9 Qs)
+              </option>
+              <option
+                value="paperUK_tourism"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Uttarakhand: Tourism (7 Qs)
+              </option>
+            </optgroup>
+
+            <!-- Group 2: Uttarakhand State Specials -->
+            <optgroup
+              label="🏔️ Uttarakhand State Specials"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper3"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Mock Test Paper 3 (Pariksha Vani Series)
+              </option>
+              <option
+                value="paper4"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Mock Test Paper 4 (Economic Survey 2025-26)
+              </option>
+              <option
+                value="paper5"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Mock Test Paper 5 (Uttarakhand Budget 2026-27)
+              </option>
+              <option
+                value="paper24"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 24: Uttarakhand Polity, Governance & Symbols (152 Qs)
+              </option>
+              <option
+                value="paper25"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 25: UK History(A,Me,Mo) PYQ Special
+              </option>
+              <option
+                value="paper25_ancient"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                ↳ Paper 25A: Ancient History Only
+              </option>
+              <option
+                value="paper25_medieval"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                ↳ Paper 25B: Medieval Dynasties Only
+              </option>
+              <option
+                value="paper25_modern"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                ↳ Paper 25C: Modern History & Movement Only
+              </option>
+            </optgroup>
+
+            <!-- Group 3: Earlier Composite Polity Modules -->
+            <optgroup
+              label="⚖️ Indian Polity Composite Modules (Papers 7–9)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper7"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 7: Preamble, Articles, Schedules & Citizenship (101 Qs)
+              </option>
+              <option
+                value="paper8"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 8: Fundamental Rights, DPSP & Fundamental Duties (69 Qs)
+              </option>
+              <option
+                value="paper9"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 9: Union Executive, Ministers & Parliament (111 Qs)
+              </option>
+            </optgroup>
+
+            <!-- Group 4: Indian Polity PYQ 2026 (Chapter-Wise Sectionals) -->
+            <optgroup
+              label="🏛️ Indian Polity PYQ 2026 (Chapter-Wise Sectionals)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper10"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 10: Constituent Assembly & Framing (35 Qs)
+              </option>
+              <option
+                value="paper11"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 11: Preamble, Features & Philosophy (42 Qs)
+              </option>
+              <option
+                value="paper12"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 12: Union, Territory & Citizenship (24 Qs)
+              </option>
+              <option
+                value="paper13"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 13: Fundamental Rights & Writs (67 Qs)
+              </option>
+              <option
+                value="paper14"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 14: DPSPs & Fundamental Duties (43 Qs)
+              </option>
+              <option
+                value="paper15"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 15: Union Executive (President, PM, COM) (64 Qs)
+              </option>
+              <option
+                value="paper16"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 16: Union Legislature & Committees (67 Qs)
+              </option>
+              <option
+                value="paper17"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 17: Judiciary (SC, HC & Subordinate Courts) (67 Qs)
+              </option>
+              <option
+                value="paper18"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 18: State Government & Legislature (25 Qs)
+              </option>
+              <option
+                value="paper19"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 19: Local Self-Government (59 Qs)
+              </option>
+              <option
+                value="paper20"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 20: Centre-State Relations & Schedules (45 Qs)
+              </option>
+              <option
+                value="paper21"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 21: Constitutional & Non-Constitutional Bodies (87 Qs)
+              </option>
+              <option
+                value="paper22"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 22: Constitutional Amendments & Emergency (48 Qs)
+              </option>
+              <option
+                value="paper23"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 23: Acts, Governance & International Law (72 Qs)
+              </option>
+            </optgroup>
+
+            <!-- Group 5: Indian Geography PYQs (Chapter-Wise) -->
+            <optgroup
+              label="🌍 Indian Geography PYQs (Chapter-Wise)"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paper26"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 26: General Introduction & Borders (37 Qs)
+              </option>
+              <option
+                value="paper27"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 27: Mountains, Plateaus, Plains & Passes (30 Qs)
+              </option>
+              <option
+                value="paper28"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 28: Drainage System, Rivers, Glaciers & Lakes (56 Qs)
+              </option>
+              <option
+                value="paper29"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 29: Monsoon, Climate & Natural Disasters (9 Qs)
+              </option>
+              <option
+                value="paper30"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 30: Forest Cover & Vegetation (17 Qs)
+              </option>
+              <option
+                value="paper31"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 31: Rocks, Soils & Minerals (43 Qs)
+              </option>
+              <option
+                value="paper32"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 32: Irrigation & River Valley Projects (18 Qs)
+              </option>
+              <option
+                value="paper33"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 33: Industry, Trade & Energy Resources (35 Qs)
+              </option>
+              <option
+                value="paper34"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 34: Transportation & Ports (13 Qs)
+              </option>
+              <option
+                value="paper35"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 35: Agriculture & Animal Husbandry (49 Qs)
+              </option>
+              <option
+                value="paper36"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 36: Human Species, Tribes & Miscellaneous (24 Qs)
+              </option>
+            </optgroup>
+
+            <optgroup
+              label="🌲 Environment & Ecology"
+              class="bg-slate-900 text-indigo-300 font-bold"
+            >
+              <option
+                value="paperEnv"
+                class="bg-indigo-800 text-white font-medium"
+              >
+                Paper 43: Environment & Ecology PYQs
+              </option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-2 min-w-0">
+          <button
+            onclick="toggleDark()"
+            id="theme-toggle"
+            class="bg-indigo-700 hover:bg-indigo-600 text-white px-2.5 py-2 rounded-lg transition-colors flex items-center shadow"
+            title="Toggle dark mode"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-4 w-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+              />
+            </svg>
+          </button>
+          <button
+            onclick="toggleProgressModal()"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors flex items-center gap-1.5 shadow"
+            title="Coverage, accuracy and weak topics"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-4 w-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"
+              />
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"
+              />
+            </svg>
+            <span class="hidden sm:inline">Progress</span>
+          </button>
+          <button
+            onclick="toggleHistoryModal()"
+            class="bg-indigo-700 hover:bg-indigo-600 text-white px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors flex items-center gap-1.5 shadow"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-4 w-4"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+              />
+            </svg>
+            Progress & Graph
+          </button>
+
+          <button
+            onclick="openCaPage()"
+            class="flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors border border-white/20"
+            title="Current Affairs practice hub"
+          >
+            <span class="text-base leading-none">&#128240;</span>
+            <span class="hidden sm:inline">Current Affairs</span>
+          </button>
+
+          <button
+            onclick="toggleSearchModal()"
+            class="flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors border border-white/20"
+            title="Search every question (Ctrl+K)"
+          >
+            <span class="text-base leading-none">&#128269;</span>
+            <span class="hidden sm:inline">Search</span>
+          </button>
+
+          <div id="quiz-controls" class="flex items-center gap-3 hidden">
+            <div
+              id="timer-box"
+              class="bg-indigo-800 px-3 py-1.5 rounded-lg font-mono font-bold text-sm border border-indigo-700 flex items-center gap-1.5"
+            >
+              <span id="timer">02:00:00</span>
+              <button
+                type="button"
+                id="btn-pause"
+                onclick="togglePause()"
+                title="Pause the timer (P)"
+                aria-label="Pause the timer"
+                class="ml-1 -mr-1 px-1.5 py-0.5 rounded text-white/90 hover:bg-white/20 leading-none text-sm"
+              >
+                &#10074;&#10074;
+              </button>
+            </div>
+            <button
+              id="btn-submit-exam"
+              onclick="finishExam()"
+              class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-1.5 rounded-lg font-semibold text-xs sm:text-sm shadow"
+            >
+              Submit
+            </button>
+            <button
+              id="btn-close-single"
+              onclick="closeSingleQuestion()"
+              class="hidden bg-white/15 hover:bg-white/25 text-white px-4 py-1.5 rounded-lg font-semibold text-xs sm:text-sm border border-white/20"
+            >
+              Close
+            </button>
+          </div>
+
+          <!-- Review Mode Controls (shown only while reviewing a submitted attempt) -->
+          <div id="review-controls" class="flex items-center gap-3 hidden">
+            <span
+              class="bg-amber-500/20 text-amber-100 border border-amber-400/40 px-3 py-1.5 rounded-lg text-xs font-semibold tracking-wide"
+            >
+              Review Mode
+            </span>
+            <button
+              onclick="exitReviewMode()"
+              class="bg-white text-indigo-900 hover:bg-indigo-50 px-4 py-1.5 rounded-lg font-semibold text-xs sm:text-sm shadow"
+            >
+              &larr; Back to Summary
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Start Screen Overlay -->
+    <main
+      id="start-layout"
+      class="flex-1 max-w-3xl w-full mx-auto px-4 py-8 flex items-center justify-center"
+    >
+      <div
+        class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 w-full text-center space-y-5"
+      >
+        <h2
+          id="start-paper-title"
+          class="text-xl sm:text-2xl font-bold text-slate-900"
+        >
+          Ready to Start Practice Session?
+        </h2>
+        <div
+          class="inline-flex items-center gap-1.5 bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1.5 rounded-full"
+        >
+          Module Size: <span id="start-question-count-badge">0 Questions</span>
+        </div>
+
+        <!-- Configuration Box -->
+        <div
+          class="max-w-md mx-auto bg-indigo-50/50 border border-indigo-100 rounded-xl p-4 text-left space-y-3.5 text-sm shadow-sm"
+        >
+          <div id="start-topic-row" class="hidden">
+            <label
+              class="block text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1"
+              >Topic / Sub-topic:</label
+            >
+            <select
+              id="start-topic-select"
+              onchange="switchSubtopic(this.value)"
+              class="w-full bg-white text-slate-800 text-xs sm:text-sm font-semibold rounded-lg px-3 py-2 border border-slate-200 focus:outline-none"
+            ></select>
+            <div
+              id="custom-topic-panel"
+              class="hidden mt-2 bg-white border border-slate-200 rounded-lg p-2.5"
+            >
+              <div class="flex items-center justify-between mb-1.5">
+                <span
+                  id="custom-topic-count"
+                  class="text-[11px] font-bold text-indigo-900 uppercase tracking-wider"
+                  >0 topics selected</span
+                >
+                <div class="flex gap-2">
+                  <button
+                    type="button"
+                    onclick="customTopicSelectAll(true)"
+                    class="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800"
+                  >
+                    All
+                  </button>
+                  <button
+                    type="button"
+                    onclick="customTopicSelectAll(false)"
+                    class="text-[11px] font-semibold text-slate-500 hover:text-slate-700"
+                  >
+                    None
+                  </button>
+                </div>
+              </div>
+              <div
+                id="custom-topic-groups"
+                class="max-h-56 overflow-y-auto space-y-2 pr-1"
+              ></div>
+            </div>
+          </div>
+          <div>
+            <label
+              class="block text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1"
+              >Evaluation Mode:</label
+            >
+            <select
+              id="eval-mode-select"
+              class="w-full bg-white text-slate-800 text-xs sm:text-sm font-semibold rounded-lg px-3 py-2 border border-slate-200 focus:outline-none"
+            >
+              <option value="instant">
+                Practice Mode (Instant live feedback on choice click)
+              </option>
+              <option value="normal">
+                Exam Mode (Reviews shown after final submission)
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label
+              class="block text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1"
+              >Duration Limit:</label
+            >
+            <select
+              id="duration-select"
+              onchange="updateStartScreenPreview(this.value)"
+              class="w-full bg-white text-slate-800 text-xs sm:text-sm font-medium rounded-lg px-3 py-2 border border-slate-200 focus:outline-none"
+            >
+              <option value="180">3 Hours (180 Mins)</option>
+              <option value="120" selected>2 Hours (120 Mins)</option>
+              <option value="60">1 Hour (60 Mins)</option>
+              <option value="30">30 Minutes (Speed Test)</option>
+              <option value="15">15 Minutes (Rapid Quiz)</option>
+            </select>
+          </div>
+
+          <div class="flex items-center pt-1 border-t border-indigo-100/60">
+            <input
+              id="shuffle-checkbox"
+              type="checkbox"
+              class="h-4 w-4 text-indigo-600 rounded cursor-pointer"
+            />
+            <label
+              for="shuffle-checkbox"
+              class="ml-2 text-xs sm:text-sm font-semibold text-indigo-950 cursor-pointer select-none"
+              >Shuffle Question Order</label
+            >
+          </div>
+        </div>
+
+        <button
+          onclick="beginExamNow()"
+          class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-xl font-semibold shadow transition-all text-sm sm:text-base w-full max-w-md"
+        >
+          Start Test Now ➔
+        </button>
+      </div>
+    </main>
+
+    <!-- Dedicated Current Affairs practice hub (start screen only) -->
+    <div id="ca-page" class="hidden fixed inset-0 z-50 bg-slate-100 overflow-y-auto">
+      <header class="sticky top-0 z-10 bg-indigo-900 text-white shadow">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <span class="text-xl leading-none">&#128240;</span>
+            <div>
+              <h1 class="text-sm sm:text-base font-bold leading-tight">Current Affairs Practice</h1>
+              <p class="text-[11px] text-indigo-200 leading-tight">Uttarakhand &middot; India &amp; World &middot; monthly</p>
+            </div>
+          </div>
+          <button onclick="closeCaPage()" class="bg-white/15 hover:bg-white/25 text-white px-3 py-1.5 rounded-lg text-xs font-semibold border border-white/20">
+            &larr; Back
+          </button>
+        </div>
+      </header>
+      <div class="max-w-4xl w-full mx-auto px-4 py-6">
+      <div class="flex gap-2 mb-4">
+        <button id="ca-tab-practice" onclick="caShowTab('practice')"
+          class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold border transition-colors">
+          Practice questions
+        </button>
+        <button id="ca-tab-facts" onclick="caShowTab('facts')"
+          class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold border transition-colors">
+          Read the facts
+        </button>
+        <button id="ca-tab-progress" onclick="caShowTab('progress')"
+          class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold border transition-colors">
+          My CA progress
+        </button>
+      </div>
+
+      <div id="ca-pane-practice">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+        <div class="flex items-start justify-between gap-3 mb-3">
+          <div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900">
+              &#128240; Current Affairs Practice
+            </h3>
+            <p class="text-xs text-slate-500 mt-0.5">
+              Practice only current affairs &mdash; pick a scope, then the months you want.
+            </p>
+          </div>
+          <button onclick="openCaPage()" class="text-slate-400 hover:text-slate-600 text-2xl font-bold px-2 leading-none">&times;</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-4" id="ca-scope-row"></div>
+
+        <div class="mb-2 flex items-center justify-between">
+          <span id="ca-chip-label" class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Months</span>
+          <div class="flex gap-2">
+            <button type="button" onclick="caSelectAllMonths(true)" class="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800">All</button>
+            <button type="button" onclick="caSelectAllMonths(false)" class="text-[11px] font-semibold text-slate-500 hover:text-slate-700">None</button>
+          </div>
+        </div>
+        <div id="ca-month-row" class="flex flex-wrap gap-1.5 mb-4"></div>
+
+        <div class="mb-2 flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Topic</span>
+          <div class="flex gap-2">
+            <button type="button" onclick="caSelectAllTopics(true)" class="text-[11px] font-semibold text-indigo-600 hover:text-indigo-800">All</button>
+            <button type="button" onclick="caSelectAllTopics(false)" class="text-[11px] font-semibold text-slate-500 hover:text-slate-700">None</button>
+          </div>
+        </div>
+        <div id="ca-topic-row" class="flex flex-wrap gap-1.5 mb-4"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-3">
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Questions</span>
+            <select id="ca-count" class="bg-white text-slate-800 text-xs font-semibold rounded-lg px-2 py-1.5 border border-slate-300 focus:outline-none">
+              <option value="0">All matching</option>
+              <option value="10">Random 10</option>
+              <option value="25">Random 25</option>
+              <option value="50">Random 50</option>
+            </select>
+            <span id="ca-available" class="text-[11px] text-slate-400"></span>
+          </div>
+          <button type="button" onclick="startCaPractice()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2 rounded-lg text-xs sm:text-sm font-semibold">
+            Start current affairs &rarr;
+          </button>
+        </div>
+      </div>
+      </div>
+
+      <div id="ca-pane-progress" class="hidden">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Your Current Affairs progress</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Only CA practice is counted here. It stays out of the main Progress meter.</p>
+            </div>
+            <button onclick="caResetProgress()"
+              class="text-[11px] font-semibold text-rose-600 hover:text-rose-700 border border-rose-200 rounded-lg px-2.5 py-1">
+              Reset CA progress
+            </button>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-4">
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Covered</div>
+              <div id="cap-cov" class="text-lg font-bold text-slate-900">0%</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Questions seen</div>
+              <div id="cap-seen" class="text-lg font-bold text-slate-900">0</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Accuracy</div>
+              <div id="cap-acc" class="text-lg font-bold text-slate-900">0%</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+              <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">Tests taken</div>
+              <div id="cap-tests" class="text-lg font-bold text-slate-900">0</div>
+            </div>
+          </div>
+          <div class="h-2 rounded bg-slate-100 overflow-hidden mb-1">
+            <div id="cap-bar" class="h-full bg-indigo-500" style="width:0%"></div>
+          </div>
+          <div id="cap-label" class="text-[11px] text-slate-500 mb-4">0 of 0 questions</div>
+          <h4 class="text-sm font-bold text-slate-900 mb-2">By scope</h4>
+          <div id="cap-scopes" class="text-xs sm:text-sm"></div>
+          <h4 class="text-sm font-bold text-slate-900 mt-4 mb-2">Recent CA tests</h4>
+          <div id="cap-history" class="text-xs sm:text-sm"></div>
+        </div>
+      </div>
+      <div id="ca-pane-facts" class="hidden">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Read the facts</h3>
+              <p class="text-xs text-slate-500 mt-0.5">Every fact from the compilation, topic by topic. Pick a topic, or search.</p>
+            </div>
+            <input id="ca-fact-search" type="text" placeholder="Search facts..."
+              oninput="renderFacts()"
+              class="bg-white text-slate-800 text-xs rounded-lg px-3 py-2 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 w-full sm:w-56" />
+          </div>
+          <div id="ca-fact-topics" class="flex flex-wrap gap-1.5 mb-3"></div>
+          <div id="ca-fact-count" class="text-[11px] text-slate-500 mb-2"></div>
+          <div id="ca-fact-list" class="space-y-1.5 max-h-[60vh] overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <!-- Test Question Screen -->
+    <main
+      id="main-layout"
+      class="hidden flex-1 max-w-7xl w-full mx-auto px-4 py-6 flex flex-col sm:flex-row gap-6"
+    >
+      <div
+        id="question-panel"
+        class="flex-1 bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col justify-between min-h-[450px]"
+      >
+        <div>
+          <div
+            class="flex justify-between items-center border-b border-slate-100 pb-3 mb-4"
+          >
+            <span class="flex items-center gap-2 flex-wrap">
+              <span
+                class="bg-indigo-100 text-indigo-800 text-xs font-semibold px-2.5 py-1 rounded"
+                id="question-category"
+                >Category</span
+              >
+              <span
+                class="hidden bg-slate-100 text-slate-600 text-xs font-medium px-2.5 py-1 rounded border border-slate-200"
+                id="question-source"
+                >Source</span
+              >
+            </span>
+            <span
+              class="text-xs sm:text-sm font-medium text-slate-500"
+              id="question-counter"
+              >Question 1</span
+            >
+          </div>
+          <h2
+            class="text-base sm:text-lg font-medium text-slate-900 mb-6 leading-relaxed whitespace-pre-line"
+            style="white-space: pre-line; line-height: 1.7"
+            id="question-text"
+          >
+            Loading...
+          </h2>
+          <div id="question-figure" class="hidden mb-6"></div>
+          <div id="question-lists" class="hidden mb-6"></div>
+          <div class="space-y-3" id="options-container"></div>
+          <div id="confidence-row" class="hidden mt-4">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+              How sure were you?
+            </p>
+            <div class="flex flex-wrap gap-2" id="confidence-chips"></div>
+            <p class="text-[11px] text-slate-400 mt-1.5">
+              Optional. It feeds the confidence breakdown on your result.
+            </p>
+          </div>
+          <div
+            id="instant-feedback-box"
+            class="hidden mt-6 bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs sm:text-sm text-slate-700"
+          ></div>
+
+          <div class="flex justify-end mt-4">
+            <button
+              type="button"
+              id="btn-flag"
+              onclick="toggleFlag()"
+              title="Flag this question as a doubt"
+              aria-label="Flag this question as a doubt"
+              class="p-2 rounded-lg border transition-colors"
+            >
+              <svg
+                id="flag-icon"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="26"
+                height="26"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="flex justify-between items-center border-t border-slate-100 pt-5 mt-6"
+        >
+          <button
+            id="btn-prev"
+            onclick="prevQuestion()"
+            class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-medium rounded-lg disabled:opacity-40"
+          >
+            &larr; Previous
+          </button>
+          <button
+            id="btn-clear"
+            onclick="clearResponse()"
+            class="px-3 py-2 text-xs sm:text-sm text-amber-600 hover:text-amber-700 font-medium"
+          >
+            Clear
+          </button>
+          <button
+            id="btn-next"
+            onclick="nextQuestion()"
+            class="px-5 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-lg"
+          >
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Palette with Locked Question Numbering -->
+      <div
+        id="palette-panel"
+        class="w-full sm:w-72 lg:w-80 bg-white rounded-xl shadow-sm border border-slate-200 p-5 flex flex-col"
+      >
+        <h3
+          class="font-bold text-slate-900 border-b border-slate-100 pb-2 mb-4 text-sm"
+        >
+          Question Palette
+        </h3>
+        <div
+          id="palette-grid"
+          class="grid grid-cols-5 gap-2 overflow-y-auto max-h-[300px] pr-1"
+        ></div>
+        <div
+          id="palette-legend"
+          class="mt-4 pt-3 border-t border-slate-100 space-y-1.5 text-xs font-medium text-slate-500"
+        >
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded bg-indigo-600"></span> Current
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded bg-emerald-600"></span> Answered
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded bg-purple-600"></span> Flagged
+            <span class="text-purple-600 font-semibold">&mdash; doubt</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded bg-slate-200"></span> Unattempted
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Results & Review Screen -->
+    <main
+      id="result-layout"
+      class="hidden flex-1 max-w-4xl w-full mx-auto px-4 py-8 space-y-6"
+    >
+      <div
+        class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 text-center"
+      >
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-2">
+          Test Summary Report
+        </h2>
+
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 my-6 text-left"
+        >
+          <div class="bg-slate-50 border rounded-xl p-3">
+            <p class="text-xs text-slate-500 uppercase">Attempted</p>
+            <p
+              id="stat-attempted"
+              class="text-xl font-bold text-slate-800 mt-1"
+            >
+              0
+            </p>
+          </div>
+          <div class="bg-emerald-50 border rounded-xl p-3">
+            <p class="text-xs text-emerald-700 uppercase">Correct</p>
+            <p
+              id="stat-correct"
+              class="text-xl font-bold text-emerald-600 mt-1"
+            >
+              0
+            </p>
+          </div>
+          <div class="bg-rose-50 border rounded-xl p-3">
+            <p class="text-xs text-rose-700 uppercase">Wrong</p>
+            <p id="stat-wrong" class="text-xl font-bold text-rose-600 mt-1">
+              0
+            </p>
+          </div>
+          <div class="bg-amber-50 border rounded-xl p-3">
+            <p class="text-xs text-amber-700 uppercase">Time</p>
+            <p
+              id="stat-time-taken"
+              class="text-xl font-bold text-amber-600 mt-1 font-mono"
+            >
+              00:00:00
+            </p>
+          </div>
+          <div class="bg-purple-50 border rounded-xl p-3">
+            <p class="text-xs text-purple-700 uppercase font-bold">
+              Percentage
+            </p>
+            <p
+              id="stat-percentage"
+              class="text-xl font-black text-purple-600 mt-1"
+            >
+              0%
+            </p>
+          </div>
+          <div class="bg-indigo-50 border rounded-xl p-3">
+            <p class="text-xs text-indigo-700 uppercase font-semibold">
+              Net Score
+            </p>
+            <p id="stat-score" class="text-2xl font-black text-indigo-600 mt-1">
+              0.00
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3">
+          <button
+            onclick="enterReviewMode()"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold"
+          >
+            Review in Exam Dashboard
+          </button>
+          <button
+            id="btn-toggle-review"
+            onclick="toggleReviewSection()"
+            class="bg-slate-800 hover:bg-slate-700 text-white px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold"
+          >
+            Review Answers ↓
+          </button>
+          <button
+            onclick="resetCurrentTest()"
+            class="bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-2.5 rounded-lg text-xs sm:text-sm font-semibold"
+          >
+            Retake Test
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="insight-card"
+        class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sm:p-6 space-y-5"
+      >
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 mb-2">Attempt strategy</h3>
+            <div id="strategy-body" class="text-xs sm:text-sm"></div>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 mb-2">Confidence breakdown</h3>
+            <div id="confidence-body" class="text-xs sm:text-sm"></div>
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 mb-2">Weakest topics in this test</h3>
+            <div id="weakest-body" class="text-xs sm:text-sm"></div>
+          </div>
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 mb-2">Why you lost marks</h3>
+            <div id="errortag-body" class="text-xs sm:text-sm"></div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-slate-900 mb-2">Questions you flagged as doubts</h3>
+          <div id="flagged-body" class="text-xs sm:text-sm"></div>
+        </div>
+      </div>
+
+      <div
+        id="review-section"
+        class="hidden bg-white rounded-2xl shadow-sm border border-slate-200 p-6 space-y-6"
+      >
+        <h3 class="text-lg font-bold text-slate-900 border-b pb-3">
+          Detailed Solution Key
+        </h3>
+        <div
+          id="review-list-container"
+          class="space-y-6 divide-y divide-slate-100"
+        ></div>
+      </div>
+    </main>
+
+    <!-- Question-level Progress & Mastery Modal -->
+    <div
+      id="progress-modal"
+      class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4 hidden"
+    >
+      <div
+        class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden"
+      >
+        <div
+          class="p-4 border-b border-slate-100 flex justify-between items-center bg-slate-50"
+        >
+          <div>
+            <h3 class="text-base font-bold text-slate-900">
+              Your Progress &amp; Mastery
+            </h3>
+            <p class="text-xs text-slate-500">
+              Coverage and accuracy across every question you have attempted
+            </p>
+          </div>
+          <button
+            onclick="toggleProgressModal()"
+            class="text-slate-400 hover:text-slate-600 text-2xl font-bold px-2 leading-none"
+          >
+            &times;
+          </button>
+        </div>
+        <div
+          class="p-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 bg-emerald-50/40 border-b border-slate-100"
+        >
+          <div
+            class="bg-white p-2.5 rounded-xl border border-emerald-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Coverage</p>
+            <p id="prog-coverage" class="text-lg font-bold text-indigo-600">
+              0%
+            </p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-emerald-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Questions Seen</p>
+            <p id="prog-seen" class="text-lg font-bold text-slate-800">0</p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-emerald-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Accuracy</p>
+            <p id="prog-accuracy" class="text-lg font-bold text-emerald-600">
+              0%
+            </p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-emerald-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Attempts</p>
+            <p id="prog-attempts" class="text-lg font-bold text-slate-700">0</p>
+          </div>
+        </div>
+        <div class="flex-1 overflow-y-auto p-4 space-y-4">
+          <div
+            class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 shadow-sm"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <span
+                class="text-xs font-bold uppercase tracking-wider text-indigo-900"
+                >Overall Coverage</span
+              >
+              <span
+                id="prog-coverage-label"
+                class="text-xs text-slate-500 font-medium"
+                >0 of 0 questions</span
+              >
+            </div>
+            <div class="w-full h-3 bg-slate-200 rounded-full overflow-hidden">
+              <div
+                id="prog-coverage-bar"
+                class="h-full bg-indigo-500 rounded-full transition-all"
+                style="width: 0%"
+              ></div>
+            </div>
+            <p id="prog-hint" class="text-xs text-slate-500 mt-2"></p>
+          </div>
+          <div
+            class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-sm"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <span
+                class="text-xs font-bold uppercase tracking-wider text-indigo-900"
+                >Subject-wise Mastery</span
+              >
+              <span class="text-xs text-slate-400 font-medium"
+                >seen &middot; accuracy</span
+              >
+            </div>
+            <div id="prog-subject-list" class="space-y-2"></div>
+          </div>
+          <div
+            class="bg-white border border-slate-200 rounded-xl p-3.5 shadow-sm"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <span
+                class="text-xs font-bold uppercase tracking-wider text-rose-700"
+                >Focus Next &mdash; Weakest Topics</span
+              >
+              <span class="text-xs text-slate-400 font-medium"
+                >lowest accuracy</span
+              >
+            </div>
+            <div id="prog-weak-list" class="space-y-2"></div>
+          </div>
+          <div class="flex flex-wrap justify-end items-center gap-2">
+            <button
+              onclick="exportProgress()"
+              class="text-xs font-semibold text-indigo-700 hover:text-indigo-800 border border-indigo-200 hover:border-indigo-300 px-3 py-1.5 rounded-lg"
+              title="Download a backup file of all your progress"
+            >
+              Export backup
+            </button>
+            <button
+              onclick="document.getElementById('import-file').click()"
+              class="text-xs font-semibold text-emerald-700 hover:text-emerald-800 border border-emerald-200 hover:border-emerald-300 px-3 py-1.5 rounded-lg"
+              title="Restore progress from a backup file"
+            >
+              Import backup
+            </button>
+            <input type="file" id="import-file" accept="application/json,.json" class="hidden" onchange="importProgress(event)" />
+            <button
+              onclick="resetProgress()"
+              class="text-xs font-semibold text-rose-600 hover:text-rose-700 border border-rose-200 hover:border-rose-300 px-3 py-1.5 rounded-lg"
+            >
+              Reset question progress
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Global Question Search Modal -->
+    <div
+      id="search-modal"
+      class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-start justify-center p-3 sm:p-4 pt-10 hidden"
+    >
+      <div
+        class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-3xl w-full max-h-[85vh] flex flex-col overflow-hidden"
+      >
+        <div class="p-3 border-b border-slate-100 bg-slate-50 flex items-center gap-2">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search any question by keyword, name, year or place..."
+            autocomplete="off"
+            oninput="runSearch(this.value)"
+            onkeydown="searchKeydown(event)"
+            class="flex-1 bg-white text-slate-800 text-sm rounded-lg px-3 py-2 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          />
+          <button
+            onclick="toggleSearchModal()"
+            class="text-slate-400 hover:text-slate-600 text-2xl font-bold px-2 leading-none"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="px-3 py-1.5 text-[11px] text-slate-500 border-b border-slate-100">
+          <span id="search-status">Type at least 2 characters</span>
+        </div>
+        <div id="search-results" class="overflow-y-auto divide-y divide-slate-100"></div>
+      </div>
+    </div>
+
+    <!-- Individual Paper Analytics & Interactive Progress Graph Modal -->
+    <div
+      id="history-modal"
+      class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 flex items-center justify-center p-3 sm:p-4 hidden"
+    >
+      <div
+        class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden"
+      >
+        <!-- Modal Header with Filter Dropdown -->
+        <div
+          class="p-4 border-b border-slate-100 flex flex-col sm:flex-row justify-between sm:items-center gap-3 bg-slate-50"
+        >
+          <div>
+            <h3 class="text-base font-bold text-slate-900">
+              Individual Paper Progress & Graph
+            </h3>
+            <p class="text-xs text-slate-500">
+              Track score changes across multiple attempts of the same test
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select
+              id="history-paper-filter"
+              onchange="renderHistoryUI()"
+              class="bg-white text-slate-800 text-xs font-semibold rounded-lg px-2.5 py-1.5 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer max-w-[200px] sm:max-w-xs truncate"
+            >
+              <option value="ALL">All Papers (Cumulative View)</option>
+              <!-- Filled Dynamically with all available test paper keys -->
+            </select>
+            <select
+              id="history-topic-filter"
+              onchange="renderHistoryUI()"
+              class="bg-white text-slate-800 text-xs font-semibold rounded-lg px-2.5 py-1.5 border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer max-w-[180px] truncate"
+              title="Narrow the graph to a single topic"
+            >
+              <option value="ALL">All Topics</option>
+            </select>
+            <button
+              onclick="toggleHistoryModal()"
+              class="text-slate-400 hover:text-slate-600 text-2xl font-bold px-2 leading-none"
+            >
+              &times;
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Statistics Cards for Selected Paper -->
+        <div
+          class="p-4 grid grid-cols-2 sm:grid-cols-4 gap-2.5 bg-indigo-50/40 border-b border-slate-100"
+        >
+          <div
+            class="bg-white p-2.5 rounded-xl border border-indigo-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Attempts Made</p>
+            <p id="hist-total-tests" class="text-lg font-bold text-slate-800">
+              0
+            </p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-indigo-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Latest Score</p>
+            <p id="hist-latest-score" class="text-lg font-bold text-indigo-600">
+              0.00
+            </p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-indigo-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Progress Change</p>
+            <p id="hist-progress-diff" class="text-lg font-bold text-slate-700">
+              0.00
+            </p>
+          </div>
+          <div
+            class="bg-white p-2.5 rounded-xl border border-indigo-100 shadow-sm"
+          >
+            <p class="text-xs text-slate-500 font-medium">Best Score</p>
+            <p id="hist-best-score" class="text-lg font-bold text-purple-600">
+              0.00
+            </p>
+          </div>
+        </div>
+
+        <!-- Scrollable Content: Graph & Attempt History Table -->
+        <div class="flex-1 overflow-y-auto p-4 space-y-4">
+          <!-- Progress Line Graph Card -->
+          <div
+            id="chart-wrapper"
+            class="bg-slate-50 border border-slate-200 rounded-xl p-3.5 shadow-sm"
+          >
+            <div class="flex justify-between items-center mb-2">
+              <span
+                class="text-xs font-bold uppercase tracking-wider text-indigo-900"
+                id="chart-title"
+                >Attempt Progress Trajectory</span
+              >
+              <span class="text-xs text-slate-400 font-medium"
+                >Score vs. Sequential Attempts</span
+              >
+            </div>
+            <div class="h-44 sm:h-52 w-full">
+              <canvas id="progressChart"></canvas>
+            </div>
+          </div>
+
+          <!-- Attempt History Table -->
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr
+                  class="border-b border-slate-200 text-xs font-bold text-slate-500 uppercase bg-slate-50"
+                >
+                  <th class="py-2 px-2.5">Date & Time</th>
+                  <th class="py-2 px-2.5">Module Name</th>
+                  <th class="py-2 px-2.5 text-center">Score</th>
+                  <th class="py-2 px-2.5 text-center">Percentage</th>
+                  <th class="py-2 px-2.5 text-center">Accuracy</th>
+                  <th class="py-2 px-2.5 text-center">Action</th>
+                </tr>
+              </thead>
+              <tbody
+                id="history-table-body"
+                class="divide-y divide-slate-100"
+              ></tbody>
+            </table>
+          </div>
+          <div
+            id="no-history-msg"
+            class="text-center py-8 text-slate-400 text-xs sm:text-sm hidden"
+          >
+            No saved attempt records found for this selection.
+          </div>
+        </div>
+
+        <!-- Sub-topic breakdown for the selected paper -->
+        <div class="p-3 border-t border-slate-200 bg-white">
+          <div class="flex justify-between items-center mb-2">
+            <span
+              class="text-xs font-bold uppercase tracking-wider text-indigo-900"
+              >Sub-topic breakdown</span
+            >
+            <span class="text-xs text-slate-400"
+              >correct / answers &middot; accuracy</span
+            >
+          </div>
+          <div
+            id="history-subtopic-list"
+            class="space-y-2 max-h-52 overflow-y-auto pr-1"
+          ></div>
+        </div>
+        <!-- Modal Footer Controls -->
+        <div
+          class="p-3 border-t border-slate-100 bg-slate-50 flex justify-between items-center"
+        >
+          <button
+            onclick="clearAllHistory()"
+            class="text-rose-600 hover:text-rose-700 text-xs font-bold px-3 py-1.5 rounded-lg border border-rose-200 hover:bg-rose-50 transition-colors"
+          >
+            Clear All History
+          </button>
+          <button
+            onclick="toggleHistoryModal()"
+            class="bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold px-4 py-1.5 rounded-lg"
+          >
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- External Questions File -->
+    <!-- Paused overlay: covers the paper so nothing can be read while the clock is stopped -->
+    <div
+      id="paused-overlay"
+      class="hidden fixed inset-0 z-40 bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4"
+    >
+      <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 p-8 text-center max-w-sm w-full">
+        <div class="text-4xl mb-3">&#9208;</div>
+        <h3 class="text-lg font-bold text-slate-900 mb-1">Test paused</h3>
+        <p class="text-xs text-slate-500 mb-5">
+          The clock is stopped and the paper is hidden. Time spent here is not counted.
+        </p>
+        <button
+          onclick="togglePause()"
+          class="bg-indigo-600 hover:bg-indigo-500 text-white px-6 py-2.5 rounded-lg text-sm font-semibold"
+        >
+          Resume test
+        </button>
+      </div>
+    </div>
+
+    <script src="questions.js"></script>
+
+    <script>
+      let currentQuestions = [];
+      let fullQuestions = [];
+      let selectionLabel = null;
+      let singleQuestionMode = false;
+      let confidence = {}; // idx -> "sure" | "ruled" | "guess"
+      let errorTags = {}; // idx -> "concept" | "recall" | "misread" | "silly" | "time"
+      let flagged = {}; // idx -> true when the user marked it as a doubt
+      let isPaused = false; // opened from Search: no timer, no submit // set when the user narrows to topics, so attempts are labelled honestly
+      let currentIdx = 0;
+      let responses = {}; confidence = {}; errorTags = {}; flagged = {};
+      let totalTime = 120 * 60;
+      let allocatedDurationSecs = 120 * 60;
+      let timerInterval;
+      let evaluationMode = "normal";
+      let reviewMode = false;
+      let progressChartInstance = null; // Stores the Chart.js instance
+
+      function showBootError(html) {
+        const el = document.getElementById("boot-error");
+        if (!el) return;
+        el.classList.remove("hidden");
+        el.innerHTML = html;
+      }
+
+      function initQuiz() {
+        if (typeof testPapers === "undefined") {
+          document.getElementById("start-paper-title").innerText =
+            "questions.js File Missing!";
+          showBootError(
+            "<b>questions.js could not be loaded.</b> Put <code>questions.js</code> in the same folder as <code>index.html</code> (keep the exact filename), then reopen index.html. While it is missing the browser console shows a <code>questions.js &hellip; ERR_FILE_NOT_FOUND</code> error.",
+          );
+          return;
+        }
+        populateHistoryFilterDropdown();
+        preparePaper(document.getElementById("paper-select").value);
+        console.log(
+          "UKPSC Test Engine ready: " +
+            Object.keys(testPapers).length +
+            " papers loaded.",
+        );
+      }
+
+      function topicKey(q) {
+        if (!q) return "";
+        const broad = q.topic ? String(q.topic).trim() : "";
+        const narrow = q.subtopic ? String(q.subtopic).trim() : "";
+        if (broad && narrow) return broad + " \u203a " + narrow;
+        return narrow || broad || q.category || "";
+      }
+      // ---- global question search ----
+      let searchIndex = null;
+      function buildSearchIndex() {
+        if (searchIndex) return searchIndex;
+        const titles = {};
+        const sel = document.getElementById("paper-select");
+        if (sel)
+          [...sel.options].forEach((o) => {
+            titles[o.value] = o.text.replace(/\s*\(\d+\s*Qs?\)\s*$/, "").trim();
+          });
+        searchIndex = [];
+        Object.keys(testPapers).forEach((pk) => {
+          (testPapers[pk] || []).forEach((q, i) => {
+            searchIndex.push({
+              pk,
+              i,
+              title: titles[pk] || pk,
+              topic: q.subtopic || q.category || "",
+              text: String(q.question || "").replace(/\s+/g, " "),
+              hay: (String(q.question || "") + " " + (q.options || []).join(" ") + " " +
+                (q.subtopic || "") + " " + (q.category || "")).toLowerCase(),
+            });
+          });
+        });
+        return searchIndex;
+      }
+      function toggleSearchModal() {
+        const m = document.getElementById("search-modal");
+        if (!m) return;
+        m.classList.toggle("hidden");
+        if (!m.classList.contains("hidden")) {
+          buildSearchIndex();
+          const inp = document.getElementById("search-input");
+          inp.value = "";
+          inp.focus();
+          runSearch("");
+        }
+      }
+      function highlight(text, term) {
+        if (!term) return esc(text);
+        const safe = esc(text);
+        const t = esc(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        return safe.replace(
+          new RegExp("(" + t + ")", "gi"),
+          '<mark style="background:#fde68a;color:#0f172a;border-radius:2px;padding:0 2px;">$1</mark>',
+        );
+      }
+      let searchHits = [];
+      function runSearch(term) {
+        const box = document.getElementById("search-results");
+        const status = document.getElementById("search-status");
+        const q = String(term || "").trim().toLowerCase();
+        if (q.length < 2) {
+          box.innerHTML = "";
+          searchHits = [];
+          status.innerText = "Type at least 2 characters";
+          return;
+        }
+        const idx = buildSearchIndex();
+        const words = q.split(/\s+/).filter(Boolean);
+        const hits = [];
+        for (let k = 0; k < idx.length && hits.length < 400; k++) {
+          const e = idx[k];
+          let ok = true;
+          for (let w = 0; w < words.length; w++)
+            if (e.hay.indexOf(words[w]) < 0) { ok = false; break; }
+          if (ok) hits.push(e);
+        }
+        searchHits = hits.slice(0, 60);
+        status.innerText =
+          hits.length === 0
+            ? "No question matched \u201c" + term + "\u201d"
+            : hits.length + " match" + (hits.length === 1 ? "" : "es") +
+              (hits.length > 60 ? " \u2014 showing first 60" : "");
+        box.innerHTML = searchHits
+          .map((e, n) => {
+            const isCancelled = false;
+            return (
+              '<button type="button" onclick="openSearchHit(' + n + ')" ' +
+              'class="w-full text-left px-3 py-2.5 hover:bg-indigo-50 transition-colors">' +
+              '<div class="flex items-center gap-2 mb-0.5 flex-wrap">' +
+              '<span class="text-[10px] font-bold uppercase tracking-wide text-indigo-600">' +
+              esc(e.title) + "</span>" +
+              (e.topic
+                ? '<span class="text-[10px] text-slate-500">&middot; ' + esc(e.topic) + "</span>"
+                : "") +
+              "</div>" +
+              '<div class="text-xs text-slate-800 leading-snug">' +
+              highlight(e.text.slice(0, 180), term.trim()) +
+              (e.text.length > 180 ? "\u2026" : "") +
+              "</div></button>"
+            );
+          })
+          .join("");
+      }
+      function searchKeydown(ev) {
+        if (ev.key === "Enter" && searchHits.length) {
+          ev.preventDefault();
+          openSearchHit(0);
+        } else if (ev.key === "Escape") {
+          toggleSearchModal();
+        }
+      }
+      function openSearchHit(n) {
+        const hit = searchHits[n];
+        if (!hit) return;
+        const m = document.getElementById("search-modal");
+        if (m) m.classList.add("hidden");
+        clearInterval(timerInterval);
+        const src = testPapers[hit.pk] || [];
+        fullQuestions = JSON.parse(JSON.stringify([src[hit.i]]));
+        currentQuestions = fullQuestions.slice();
+        selectionLabel = "search result";
+        singleQuestionMode = true;
+        currentIdx = 0;
+        responses = {}; confidence = {}; errorTags = {}; flagged = {};
+        reviewMode = false;
+        document.getElementById("start-layout").classList.add("hidden");
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-controls").classList.add("hidden");
+        document.getElementById("main-layout").classList.remove("hidden");
+        document.getElementById("quiz-controls").classList.remove("hidden");
+        document.getElementById("start-question-count-badge").innerText = "1 Question";
+        beginExamNow();
+      }
+
+      function esc(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/"/g, "&quot;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+      }
+      // Keep every paper label's question count truthful, whatever the data holds.
+      function syncPaperCounts() {
+        const sel = document.getElementById("paper-select");
+        if (!sel || typeof testPapers === "undefined") return;
+        let fixed = 0;
+        [...sel.options].forEach((o) => {
+          const arr = testPapers[o.value];
+          if (!Array.isArray(arr)) return;
+          const base = o.text.replace(/\s*\(\d+\s*Qs?\)\s*$/, "").trim();
+          const want = base + " (" + arr.length + " Qs)";
+          if (o.text !== want) { o.text = want; fixed++; }
+        });
+        if (fixed) console.log("paper counts synced:", fixed);
+      }
+
+      // Chronological teaching order for the topic picker; anything unlisted sorts last, alphabetically.
+      const TOPIC_ORDER = [
+        "Ancient – Harappan Civilization",
+        "Ancient – Vedic, Sangam & Mahajanapadas",
+        "Ancient – Religious Movements & Greek Contacts",
+        "Ancient – Mauryan Empire",
+        "Ancient – Gupta Empire",
+        "Ancient – Post-Gupta Period",
+        "Medieval – Delhi Sultanate",
+        "Medieval – Vijayanagar & Bahmani",
+        "Medieval – Mughal Empire",
+        "Medieval – Maratha, Sikh & Jat",
+        "Modern – Advent of Europeans",
+        "Modern – Company Rule & Legal Codes 1757-1857",
+        "Modern – 1857 Revolt",
+        "Modern – Peasant, Tribal & Caste Movements",
+        "Modern – British Systems after 1858",
+        "Modern – Economic Impact of British Rule",
+        "Modern – Socio-Religious Reform",
+        "Modern – Education & Press",
+        "Modern – Viceroys of India",
+        "Modern – Growth of Nationalism",
+        "Modern – Indian National Congress",
+        "Modern – Gandhian Era 1915-1922",
+        "Modern – Civil Disobedience & Round Tables 1927-1934",
+        "Modern – 1935 to Independence",
+      ].map((t) => t.trim());
+      const topicRank = (k) => {
+        const i = TOPIC_ORDER.indexOf(k);
+        return i < 0 ? 999 : i;
+      };
+
+      function buildSubtopicDropdown(qs) {
+        const sel = document.getElementById("start-topic-select");
+        const row = document.getElementById("start-topic-row");
+        if (!sel || !row) return;
+        const cp0 = document.getElementById("custom-topic-panel");
+        if (cp0) cp0.classList.add("hidden");
+        const keys = [];
+        qs.forEach((q) => {
+          const k = topicKey(q);
+          if (k && keys.indexOf(k) < 0) keys.push(k);
+        });
+        keys.sort(
+          (a, b) =>
+            (a === "Miscellaneous") - (b === "Miscellaneous") ||
+            topicRank(a) - topicRank(b) ||
+            a.localeCompare(b),
+        );
+        const cpanelEarly = document.getElementById("custom-topic-panel");
+        if (keys.length <= 1) {
+          row.classList.add("hidden");
+          sel.innerHTML = '<option value="ALL">All Topics</option>';
+          if (cpanelEarly) cpanelEarly.classList.add("hidden");
+          return;
+        }
+        row.classList.remove("hidden");
+        // count per topic, then render grouped by period so the order is obvious
+        const counts = {};
+        qs.forEach((q) => {
+          const k = topicKey(q);
+          if (k) counts[k] = (counts[k] || 0) + 1;
+        });
+        // Modern is split: a chronological spine, then cross-cutting themes
+        // that span the whole colonial period and so have no place on it.
+        const CHRONO = [
+          "Modern – Advent of Europeans",
+          "Modern – Company Rule & Legal Codes 1757-1857",
+          "Modern – 1857 Revolt",
+          "Modern – British Systems after 1858",
+          "Modern – Growth of Nationalism",
+          "Modern – Indian National Congress",
+          "Modern – Gandhian Era 1915-1922",
+          "Modern – Civil Disobedience & Round Tables 1927-1934",
+          "Modern – 1935 to Independence",
+        ];
+        const THEMES = [
+          "Modern – Economic Impact of British Rule",
+          "Modern – Socio-Religious Reform",
+          "Modern – Education & Press",
+          "Modern – Peasant, Tribal & Caste Movements",
+          "Modern – Viceroys of India",
+        ];
+        // Group by period only when the topics actually carry period prefixes
+        // (the History bank does); every other subject bank gets one flat group.
+        const hasEras = keys.some(
+          (k) => k.indexOf("Ancient – ") === 0 || k.indexOf("Medieval – ") === 0 || k.indexOf("Modern – ") === 0,
+        );
+        const SUBSEP = " \u203a ";
+        const hasSub = keys.some((k) => k.indexOf(SUBSEP) > 0);
+        const GROUPS = hasEras
+          ? [
+              ["Ancient India", "Ancient – "],
+              ["Medieval India", "Medieval – "],
+              ["Modern India — chronological", "Modern – ", CHRONO],
+              ["Modern India — themes across the period", "Modern – ", THEMES],
+            ]
+          : hasSub
+            ? [...new Set(keys.map((k) => k.split(SUBSEP)[0]))]
+                .sort((a, b) => a.localeCompare(b))
+                .map((g) => [g, g + SUBSEP])
+            : [["Topics", ""]];
+        let html = '<option value="ALL">All Topics (' + qs.length + ")</option>";
+        const used = new Set();
+        GROUPS.forEach(([label, prefix, order]) => {
+          const inGroup = order
+            ? order.filter((k) => keys.indexOf(k) >= 0)
+            : keys.filter((k) => k.indexOf(prefix) === 0);
+          if (!inGroup.length) return;
+          inGroup.forEach((k) => used.add(k));
+          html += '<optgroup label="' + esc(label) + '">';
+          inGroup.forEach((k) => {
+            const short = k.slice(prefix.length);
+            html +=
+              '<option value="' + esc(k) + '">' +
+              esc(short) + " (" + (counts[k] || 0) + ")</option>";
+          });
+          html += "</optgroup>";
+        });
+        const rest = keys.filter((k) => !used.has(k));
+        if (rest.length) {
+          html += '<optgroup label="Other">';
+          rest.forEach((k) => {
+            html +=
+              '<option value="' + esc(k) + '">' + esc(k) +
+              " (" + (counts[k] || 0) + ")</option>";
+          });
+          html += "</optgroup>";
+        }
+        html += '<option value="CUSTOM">Custom mix \u2014 pick several\u2026</option>';
+        sel.innerHTML = html;
+        sel.value = "ALL";
+        const cpanel = document.getElementById("custom-topic-panel");
+        if (cpanel) cpanel.classList.add("hidden");
+        buildCustomTopicPanel(keys, counts, GROUPS);
+      }
+      // ---- custom multi-topic selection ----
+      let customTopicGroups = null;
+      function buildCustomTopicPanel(keys, counts, groups) {
+        const box = document.getElementById("custom-topic-groups");
+        if (!box) return;
+        customTopicGroups = groups;
+        let html = "";
+        groups.forEach(([label, prefix, order], gi) => {
+          const inGroup = order
+            ? order.filter((k) => keys.indexOf(k) >= 0)
+            : keys.filter((k) => k.indexOf(prefix) === 0);
+          if (!inGroup.length) return;
+          html +=
+            '<div><div class="flex items-center justify-between mb-1">' +
+            '<span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">' +
+            esc(label) + "</span>" +
+            '<button type="button" onclick="customTopicToggleGroup(' + gi + ')" ' +
+            'class="text-[10px] font-semibold text-indigo-600 hover:text-indigo-800">toggle</button>' +
+            "</div>";
+          inGroup.forEach((k) => {
+            const short = order ? k.split(" – ").slice(1).join(" – ") : k.slice(prefix.length);
+            html +=
+              '<label class="flex items-center gap-2 py-0.5 cursor-pointer">' +
+              '<input type="checkbox" class="custom-topic-cb accent-indigo-600" ' +
+              'data-key="' + esc(k) + '" data-group="' + gi + '" ' +
+              'onchange="applyCustomTopics()">' +
+              '<span class="text-xs text-slate-700">' + esc(short) +
+              ' <span class="text-slate-400">(' + (counts[k] || 0) + ")</span></span></label>";
+          });
+          html += "</div>";
+        });
+        box.innerHTML = html;
+      }
+      function customTopicToggleGroup(gi) {
+        const cbs = [...document.querySelectorAll('.custom-topic-cb[data-group="' + gi + '"]')];
+        const allOn = cbs.every((c) => c.checked);
+        cbs.forEach((c) => (c.checked = !allOn));
+        applyCustomTopics();
+      }
+      function customTopicSelectAll(on) {
+        document.querySelectorAll(".custom-topic-cb").forEach((c) => (c.checked = on));
+        applyCustomTopics();
+      }
+      function applyCustomTopics() {
+        const picked = [...document.querySelectorAll(".custom-topic-cb")]
+          .filter((c) => c.checked)
+          .map((c) => c.dataset.key);
+        const label = document.getElementById("custom-topic-count");
+        if (label)
+          label.innerText =
+            picked.length + (picked.length === 1 ? " topic selected" : " topics selected");
+        if (!picked.length) {
+          selectionLabel = null;
+        } else if (picked.length === 1) {
+          selectionLabel = picked[0].split(" – ").slice(1).join(" – ");
+        } else {
+          const era = (p) => picked.every((k) => k.indexOf(p) === 0);
+          const n = picked.length;
+          selectionLabel = era("Ancient – ")
+            ? "Ancient (" + n + " topics)"
+            : era("Medieval – ")
+              ? "Medieval (" + n + " topics)"
+              : era("Modern – ")
+                ? "Modern (" + n + " topics)"
+                : "Custom mix (" + n + " topics)";
+        }
+        currentQuestions = picked.length
+          ? fullQuestions.filter((q) => picked.indexOf(topicKey(q)) >= 0)
+          : [];
+        currentIdx = 0;
+        responses = {}; confidence = {}; errorTags = {}; flagged = {};
+        clearInterval(timerInterval);
+        document.getElementById("quiz-controls").classList.add("hidden");
+        document.getElementById("main-layout").classList.add("hidden");
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-controls").classList.add("hidden");
+        document.getElementById("start-layout").classList.remove("hidden");
+        reviewMode = false;
+        document.getElementById("start-question-count-badge").innerText =
+          currentQuestions.length + " Questions";
+        updateStartScreenPreview(
+          parseInt(document.getElementById("duration-select").value),
+        );
+      }
+
+      function switchSubtopic(v) {
+        const panel = document.getElementById("custom-topic-panel");
+        if (v === "CUSTOM") {
+          if (panel) panel.classList.remove("hidden");
+          applyCustomTopics();
+          return;
+        }
+        if (panel) panel.classList.add("hidden");
+        selectionLabel =
+          v === "ALL" || !v ? null : String(v).split(" – ").slice(1).join(" – ") || v;
+        currentQuestions =
+          v === "ALL" || !v
+            ? fullQuestions.slice()
+            : fullQuestions.filter((q) => topicKey(q) === v);
+        currentIdx = 0;
+        responses = {}; confidence = {}; errorTags = {}; flagged = {};
+        clearInterval(timerInterval);
+        document.getElementById("quiz-controls").classList.add("hidden");
+        document.getElementById("main-layout").classList.add("hidden");
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-controls").classList.add("hidden");
+        document.getElementById("start-layout").classList.remove("hidden");
+        reviewMode = false;
+        document.getElementById("start-question-count-badge").innerText =
+          currentQuestions.length + " Questions";
+        updateStartScreenPreview(
+          parseInt(document.getElementById("duration-select").value),
+        );
+      }
+
+      function preparePaper(paperKey) {
+        singleQuestionMode = false;
+        try { buildCaHub(); } catch (e) {}
+        clearInterval(timerInterval);
+        let rawData = testPapers[paperKey] || [];
+        fullQuestions = JSON.parse(JSON.stringify(rawData));
+        currentQuestions = fullQuestions.slice();
+        currentIdx = 0;
+        responses = {}; confidence = {}; errorTags = {}; flagged = {};
+        buildSubtopicDropdown(fullQuestions);
+
+        const mins = parseInt(document.getElementById("duration-select").value);
+        totalTime = mins * 60;
+        allocatedDurationSecs = mins * 60;
+
+        document.getElementById("quiz-controls").classList.add("hidden");
+        document.getElementById("main-layout").classList.add("hidden");
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("start-layout").classList.remove("hidden");
+        document.getElementById("paper-select").disabled = false;
+        reviewMode = false;
+        document.getElementById("review-controls").classList.add("hidden");
+
+        const selectedOptionText = document.querySelector(
+          `#paper-select option[value="${paperKey}"]`,
+        ).text;
+        document.getElementById("start-paper-title").innerText =
+          selectedOptionText;
+        document.getElementById("start-question-count-badge").innerText =
+          `${currentQuestions.length} Questions`;
+        updateStartScreenPreview(mins);
+      }
+
+      function updateStartScreenPreview(mins) {
+        const m = parseInt(mins);
+        totalTime = m * 60;
+        allocatedDurationSecs = m * 60;
+        let hrs = Math.floor(totalTime / 3600);
+        let minsRem = Math.floor((totalTime % 3600) / 60);
+        let secs = totalTime % 60;
+        document.getElementById("timer").innerText =
+          `${String(hrs).padStart(2, "0")}:${String(minsRem).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      }
+
+      function shuffle(arr) {
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+      }
+
+      function switchPaper(val) {
+        caActive = false;
+        preparePaper(val);
+      }
+
+      function beginExamNow() {
+        if (currentQuestions.length === 0) {
+          alert("No questions configured in this paper.");
+          return;
+        }
+        evaluationMode = document.getElementById("eval-mode-select").value;
+        if (document.getElementById("shuffle-checkbox").checked)
+          currentQuestions = shuffle(currentQuestions);
+
+        document.getElementById("start-layout").classList.add("hidden");
+        document.getElementById("quiz-controls").classList.remove("hidden");
+        document.getElementById("main-layout").classList.remove("hidden");
+
+        const tBox = document.getElementById("timer-box");
+        const sBtn = document.getElementById("btn-submit-exam");
+        const cBtn = document.getElementById("btn-close-single");
+        if (singleQuestionMode) {
+          if (tBox) tBox.classList.add("hidden");
+          if (sBtn) sBtn.classList.add("hidden");
+          if (cBtn) cBtn.classList.remove("hidden");
+        } else {
+          if (tBox) tBox.classList.remove("hidden");
+          if (sBtn) sBtn.classList.remove("hidden");
+          if (cBtn) cBtn.classList.add("hidden");
+          startTimer();
+        }
+        isPaused = false;
+        const po = document.getElementById("paused-overlay");
+        if (po) po.classList.add("hidden");
+        const pb = document.getElementById("btn-pause");
+        if (pb) {
+          pb.innerHTML = "&#10074;&#10074;";
+          pb.title = "Pause the timer (P)";
+        }
+
+        renderQuestion();
+        renderPalette();
+        applyResponsiveLayout();
+      }
+
+      function closeSingleQuestion() {
+        singleQuestionMode = false;
+        isPaused = false;
+        const po1 = document.getElementById("paused-overlay");
+        if (po1) po1.classList.add("hidden");
+        clearInterval(timerInterval);
+        preparePaper(document.getElementById("paper-select").value);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function resetCurrentTest() {
+        preparePaper(document.getElementById("paper-select").value);
+      }
+
+      // ---- Review Mode: reuse the exam dashboard to review a submitted attempt ----
+      function jumpToReview(idx) {
+        if (!currentQuestions || !currentQuestions[idx]) return;
+        reviewMode = true;
+        clearInterval(timerInterval);
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-section").classList.add("hidden");
+        document.getElementById("start-layout").classList.add("hidden");
+        document.getElementById("main-layout").classList.remove("hidden");
+        document.getElementById("quiz-controls").classList.add("hidden");
+        document.getElementById("review-controls").classList.remove("hidden");
+        currentIdx = idx;
+        renderQuestion();
+        renderPalette();
+        applyResponsiveLayout();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function enterReviewMode() {
+        reviewMode = true;
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-section").classList.add("hidden");
+        document.getElementById("start-layout").classList.add("hidden");
+        document.getElementById("main-layout").classList.remove("hidden");
+        document.getElementById("quiz-controls").classList.add("hidden");
+        document.getElementById("review-controls").classList.remove("hidden");
+        currentIdx = 0;
+        renderQuestion();
+        renderPalette();
+        applyResponsiveLayout();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function exitReviewMode() {
+        reviewMode = false;
+        document.getElementById("main-layout").classList.add("hidden");
+        document.getElementById("review-controls").classList.add("hidden");
+        document.getElementById("result-layout").classList.remove("hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderLegend() {
+        const legend = document.getElementById("palette-legend");
+        if (!legend) return;
+        if (reviewMode) {
+          legend.innerHTML = `
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-indigo-600"></span> Current
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-emerald-600"></span> Correct
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-rose-600"></span> Wrong
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-slate-100 border border-slate-300"></span> Not Attempted
+            </div>`;
+        } else {
+          legend.innerHTML = `
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-indigo-600"></span> Current
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-emerald-600"></span> Answered
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-purple-600"></span> Flagged
+              <span class="text-purple-600 font-semibold">&mdash; doubt</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded bg-slate-200"></span> Unattempted
+            </div>`;
+        }
+      }
+
+      function selectOption(idx) {
+        if (reviewMode) return;
+        if (evaluationMode === "instant" && responses[currentIdx] !== undefined)
+          return;
+        responses[currentIdx] = idx;
+        renderQuestion();
+        renderPalette();
+      }
+
+      function toggleFigureZoom(img) {
+        const zoomed = img.dataset.zoomed === "1";
+        img.dataset.zoomed = zoomed ? "0" : "1";
+        img.classList.toggle("max-h-80", zoomed);
+        img.classList.toggle("max-h-none", !zoomed);
+        img.classList.toggle("max-w-full", zoomed);
+        img.classList.toggle("max-w-none", !zoomed);
+        img.classList.toggle("cursor-zoom-in", zoomed);
+        img.classList.toggle("cursor-zoom-out", !zoomed);
+      }
+
+      function renderQuestion() {
+        const q = currentQuestions[currentIdx];
+        document.getElementById("question-category").innerText = q.category;
+        const srcEl = document.getElementById("question-source");
+        if (q.source) {
+          srcEl.innerText = q.source;
+          srcEl.classList.remove("hidden");
+        } else {
+          srcEl.classList.add("hidden");
+        }
+        document.getElementById("question-counter").innerText =
+          `Q ${currentIdx + 1} / ${currentQuestions.length}`;
+        const cancelledNote = document.getElementById("question-source");
+        if (cancelledNote) {
+          if (currentQuestions[currentIdx].deleted) {
+            cancelledNote.innerHTML = '<span class="text-rose-600 font-bold">Cancelled by the Commission — not scored</span>';
+          }
+        }
+        const qText = document.getElementById("question-text");
+        if (qText && q.questionImage) {
+          qText.classList.add("hidden");
+        } else if (qText) {
+          qText.classList.remove("hidden");
+        }
+        const figEl = document.getElementById("question-figure");
+        if (figEl) {
+          const fig = q.figure || q.image || "";
+          if (fig) {
+            const src = /^data:/.test(fig) ? fig : fig;
+            const cap = q.questionImage ? "max-h-[34rem]" : "max-h-80";
+            figEl.innerHTML =
+              '<img src="' + src + '" alt="Question figure" ' +
+              'class="mx-auto block max-w-full ' + cap + ' w-auto h-auto object-contain rounded-lg border border-slate-200 bg-white p-2 cursor-zoom-in" ' +
+              'onclick="toggleFigureZoom(this)">';
+            figEl.classList.remove("hidden");
+          } else {
+            figEl.innerHTML = "";
+            figEl.classList.add("hidden");
+          }
+        }
+
+        const listsEl = document.getElementById("question-lists");
+        if (q.lists && q.lists.left && q.lists.left.length) {
+          document.getElementById("question-text").innerText =
+            q.lists.intro || q.question;
+          const esc = (t) =>
+            String(t)
+              .replace(/&/g, "&amp;")
+              .replace(/</g, "&lt;")
+              .replace(/>/g, "&gt;");
+          const colL = q.lists.left
+            .map(
+              (t, i) =>
+                '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
+                String.fromCharCode(65 + i) +
+                '.</span><span class="text-slate-800">' +
+                esc(t) +
+                "</span></div>",
+            )
+            .join("");
+          const colR = q.lists.right
+            .map(
+              (t, i) =>
+                '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
+                (i + 1) +
+                '.</span><span class="text-slate-800">' +
+                esc(t) +
+                "</span></div>",
+            )
+            .join("");
+          listsEl.innerHTML =
+            '<div class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:text-base rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">' +
+            '<div class="space-y-2">' +
+            colL +
+            "</div>" +
+            '<div class="space-y-2">' +
+            colR +
+            "</div></div>";
+          listsEl.classList.remove("hidden");
+        } else {
+          document.getElementById("question-text").innerText = q.question;
+          listsEl.innerHTML = "";
+          listsEl.classList.add("hidden");
+        }
+
+        const container = document.getElementById("options-container");
+        container.innerHTML = "";
+        const userHasAnswered = responses[currentIdx] !== undefined;
+        const feedbackBox = document.getElementById("instant-feedback-box");
+
+        q.options.forEach((opt, idx) => {
+          const isChecked = responses[currentIdx] === idx;
+          const optionWrapper = document.createElement("div");
+          let styleClasses =
+            "flex items-center border rounded-xl p-3.5 transition-all text-xs sm:text-sm ";
+
+          if ((evaluationMode === "instant" && userHasAnswered) || reviewMode) {
+            optionWrapper.style.cursor = "default";
+            if (idx === q.answer) {
+              styleClasses +=
+                "border-emerald-500 bg-emerald-50 text-emerald-900 font-medium";
+            } else if (isChecked && idx !== q.answer) {
+              styleClasses += "border-rose-400 bg-rose-50 text-rose-900";
+            } else {
+              styleClasses += "border-slate-200 opacity-60";
+            }
+          } else {
+            optionWrapper.style.cursor = "pointer";
+            styleClasses += isChecked
+              ? "border-indigo-600 bg-indigo-50/70 shadow-sm"
+              : "border-slate-200 hover:bg-slate-50";
+            optionWrapper.onclick = () => selectOption(idx);
+          }
+
+          optionWrapper.className = styleClasses;
+          optionWrapper.innerHTML = `
+                    <input type="radio" name="option" ${isChecked ? "checked" : ""} ${(evaluationMode === "instant" && userHasAnswered) || reviewMode ? "disabled" : ""} class="h-4 w-4 text-indigo-600 pointer-events-none">
+                    <label class="ml-2.5 font-medium text-slate-700 block w-full pointer-events-none">${String.fromCharCode(65 + idx)}. ${opt}</label>
+                `;
+          container.appendChild(optionWrapper);
+        });
+
+        if ((evaluationMode === "instant" && userHasAnswered) || reviewMode) {
+          feedbackBox.classList.remove("hidden");
+          const answered = userHasAnswered;
+          const chosenCorrectly =
+            answered && responses[currentIdx] === q.answer;
+          let verdict = "✗ Incorrect Selection";
+          let verdictClass = "text-rose-700";
+          if (chosenCorrectly) {
+            verdict = "✓ Correct Answer!";
+            verdictClass = "text-emerald-700";
+          } else if (!answered) {
+            verdict = "— Not Attempted";
+            verdictClass = "text-slate-600";
+          }
+          feedbackBox.innerHTML = `
+                    <div class="font-bold mb-1 ${verdictClass}">
+                        ${verdict}
+                    </div>
+                    <p class="mt-1"><strong>Correct Answer:</strong> ${String.fromCharCode(65 + q.answer)}. ${q.options[q.answer]}</p>
+                    <p class="mt-1"><strong>Explanation:</strong> ${q.explanation}</p>
+                `;
+        } else {
+          feedbackBox.classList.add("hidden");
+        }
+
+        document.getElementById("btn-prev").disabled = currentIdx === 0;
+        document.getElementById("btn-next").innerText =
+          currentIdx === currentQuestions.length - 1
+            ? reviewMode
+              ? "Back to Summary"
+              : singleQuestionMode
+                ? "Close"
+                : "Finish Test"
+            : "Next \u2192";
+        document.getElementById("btn-clear").disabled =
+          (evaluationMode === "instant" && userHasAnswered) || reviewMode;
+        renderConfidenceRow();
+        renderFlagButton();
+      }
+
+      // Guaranteed locked palette numbering
+      const CONF_LABELS = {
+        sure: "Sure",
+        ruled: "Ruled out 2",
+        guess: "Guess",
+      };
+      function renderConfidenceRow() {
+        const row = document.getElementById("confidence-row");
+        const box = document.getElementById("confidence-chips");
+        if (!row || !box) return;
+        const answered = responses[currentIdx] !== undefined;
+        if (
+          reviewMode ||
+          singleQuestionMode ||
+          !answered ||
+          evaluationMode === "instant"
+        ) {
+          row.classList.add("hidden");
+          return;
+        }
+        row.classList.remove("hidden");
+        const chosen = confidence[currentIdx];
+        box.innerHTML = Object.keys(CONF_LABELS)
+          .map((k) => {
+            const on = chosen === k;
+            return (
+              '<button type="button" onclick="setConfidence(\'' + k + '\')" ' +
+              'class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ' +
+              (on
+                ? "bg-indigo-600 text-white border-indigo-600"
+                : "bg-white text-slate-600 border-slate-300 hover:border-indigo-400") +
+              '">' + CONF_LABELS[k] + "</button>"
+            );
+          })
+          .join("");
+      }
+      function setConfidence(k) {
+        confidence[currentIdx] = confidence[currentIdx] === k ? undefined : k;
+        if (confidence[currentIdx] === undefined) delete confidence[currentIdx];
+        renderConfidenceRow();
+      }
+
+      function toggleFlag() {
+        if (flagged[currentIdx]) delete flagged[currentIdx];
+        else flagged[currentIdx] = true;
+        renderQuestion();
+        renderPalette();
+      }
+      // ---------- Current Affairs hub ----------
+      let caState = { scope: "all", months: new Set(), topics: new Set(), random: 0 };
+      const CA_MONTH_ORDER = ["Sep 2025","Oct 2025","Nov 2025","Dec 2025","Jan 2026","Feb 2026","Mar 2026","Apr 2026","May 2026","Jun 2026","Jul 2026","Aug 2026","Sep 2026","Oct 2026","Nov 2026","Dec 2026","Undated"];
+
+      function caPool() {
+        // any paper that is current-affairs only: key starts paperCA, or every question is CA
+        const out = [];
+        Object.keys(testPapers).forEach((k) => {
+          const arr = testPapers[k] || [];
+          if (!arr.length) return;
+          const isCA =
+            k.indexOf("paperCA") === 0 ||
+            arr.every((q) => /current affairs/i.test(q.category || ""));
+          if (!isCA) return;
+          arr.forEach((q) => {
+            if (q.deleted) return;
+            out.push({ key: k, q, month: q.subtopic || "Undated" });
+          });
+        });
+        return out;
+      }
+      function caScopeOf(key) {
+        if (/notes/i.test(key)) return "notes";
+        if (/static/i.test(key)) return "static";
+        if (/uk|uttarakhand/i.test(key)) return "uk";
+        if (/india|world|intl|nat|sci/i.test(key)) return "india";
+        return "all";
+      }
+      // ---------- Read-the-facts mode ----------
+      let caTab = "practice";
+      let caFactTopic = "ALL";
+      function caShowTab(which) {
+        caTab = which;
+        const p = document.getElementById("ca-pane-practice");
+        const f = document.getElementById("ca-pane-facts");
+        const g = document.getElementById("ca-pane-progress");
+        const bp = document.getElementById("ca-tab-practice");
+        const bf = document.getElementById("ca-tab-facts");
+        const bg = document.getElementById("ca-tab-progress");
+        const on = "bg-indigo-600 text-white border-indigo-600";
+        const off = "bg-white text-slate-700 border-slate-300 hover:border-indigo-400";
+        const base = "px-4 py-2 rounded-lg text-xs sm:text-sm font-bold border transition-colors ";
+        if (p) p.classList.toggle("hidden", which !== "practice");
+        if (f) f.classList.toggle("hidden", which !== "facts");
+        if (g) g.classList.toggle("hidden", which !== "progress");
+        if (bp) bp.className = base + (which === "practice" ? on : off);
+        if (bf) bf.className = base + (which === "facts" ? on : off);
+        if (bg) bg.className = base + (which === "progress" ? on : off);
+        if (which === "facts") renderFacts();
+        if (which === "progress") renderCaProgress();
+      }
+
+      // ---------- CA-only progress ----------
+      function caProgressData() {
+        const all = loadProgress();
+        const seen = {}, acc = { seen: 0, att: 0, cor: 0 };
+        let n = 0;
+        Object.keys(all).forEach((k) => {
+          const paper = String(k).split("#")[0];
+          if (!isCAPaper(paper)) return;
+          n += 1;
+          const e = all[k];
+          acc.seen += 1;
+          acc.att += e.s || 0;
+          acc.cor += e.c || 0;
+          const sc =
+            paper === "paperCA_india" ? "India & World"
+              : paper === "paperCA_uk" ? "Uttarakhand"
+              : paper === "paperCA_static" ? "Static GK"
+              : "All scopes";
+          if (!seen[sc]) seen[sc] = { seen: 0, att: 0, cor: 0 };
+          seen[sc].seen += 1;
+          seen[sc].att += e.s || 0;
+          seen[sc].cor += e.c || 0;
+        });
+        return { seen: n, scopes: seen, tot: acc };
+      }
+      function caBankTotal() {
+        let t = 0;
+        Object.keys(testPapers).forEach((k) => {
+          if (isCAPaper(k)) t += testPapers[k].length;
+        });
+        return t;
+      }
+      function renderCaProgress() {
+        const d = caProgressData();
+        const total = caBankTotal();
+        const cov = total ? (d.seen / total) * 100 : 0;
+        const accPct = d.tot.att ? (d.tot.cor / d.tot.att) * 100 : 0;
+        const set = (id, v) => {
+          const el = document.getElementById(id);
+          if (el) el.innerText = v;
+        };
+        set("cap-cov", cov.toFixed(1) + "%");
+        set("cap-seen", d.seen.toLocaleString("en-IN"));
+        set("cap-acc", accPct.toFixed(1) + "%");
+        const hist = JSON.parse(localStorage.getItem("examHistory") || "[]").filter((r) => isCAPaper(r.paperKey));
+        set("cap-tests", hist.length);
+        const bar = document.getElementById("cap-bar");
+        if (bar) bar.style.width = Math.min(100, cov) + "%";
+        set("cap-label", d.seen.toLocaleString("en-IN") + " of " + total.toLocaleString("en-IN") + " CA questions");
+
+        const box = document.getElementById("cap-scopes");
+        if (box) {
+          const rows = Object.keys(d.scopes)
+            .map((s) => {
+              const v = d.scopes[s];
+              const a = v.att ? (v.cor / v.att) * 100 : 0;
+              const cls = a >= 70 ? "text-emerald-600" : a >= 40 ? "text-amber-600" : "text-rose-600";
+              return (
+                '<div class="flex items-center justify-between py-1 border-b border-slate-100 last:border-0">' +
+                '<span class="text-slate-700 truncate pr-2">' + esc(s) + "</span>" +
+                '<span class="whitespace-nowrap text-slate-500">' + v.seen + " seen &middot; " +
+                '<span class="font-semibold ' + cls + '">' + a.toFixed(0) + "%</span></span></div>"
+              );
+            })
+            .join("");
+          box.innerHTML = rows || '<p class="text-slate-500">No CA practice recorded yet.</p>';
+        }
+
+        const hb = document.getElementById("cap-history");
+        if (hb) {
+          const rows = hist
+            .slice(0, 8)
+            .map(
+              (r) =>
+                '<div class="flex items-center justify-between py-1 border-b border-slate-100 last:border-0">' +
+                '<span class="text-slate-700 truncate pr-2">' + esc(r.paperTitle || r.paperKey) + "</span>" +
+                '<span class="whitespace-nowrap text-slate-500">' + r.score + "/" + r.totalMarks +
+                " &middot; " + Math.round(r.percentage) + "%</span></div>",
+            )
+            .join("");
+          hb.innerHTML = rows || '<p class="text-slate-500">No CA tests yet.</p>';
+        }
+      }
+      function caResetProgress() {
+        if (!confirm("Reset all Current Affairs practice progress? Your other progress and history stay intact.")) return;
+        const all = loadProgress();
+        Object.keys(all).forEach((k) => {
+          if (isCAPaper(String(k).split("#")[0])) delete all[k];
+        });
+        localStorage.setItem(PROG_KEY, JSON.stringify(all));
+        renderCaProgress();
+      }
+      function caFacts() {
+        return (typeof CA_FACTS !== "undefined" && Array.isArray(CA_FACTS)) ? CA_FACTS : [];
+      }
+      function renderFacts() {
+        const list = document.getElementById("ca-fact-list");
+        if (!list) return;
+        const all = caFacts();
+        const topicsBox = document.getElementById("ca-fact-topics");
+        const counts = {};
+        all.forEach((x) => (counts[x.topic] = (counts[x.topic] || 0) + 1));
+        const topics = Object.keys(counts);
+        if (topicsBox) {
+          topicsBox.innerHTML =
+            '<button type="button" onclick="caFactSetTopic(\'ALL\')" ' +
+            'class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition-colors ' +
+            (caFactTopic === "ALL" ? "bg-indigo-600 text-white border-indigo-600" : "bg-white text-slate-600 border-slate-300 hover:border-indigo-400") +
+            '">All topics (' + all.length + ")</button>" +
+            topics.map((t) =>
+              '<button type="button" onclick="caFactSetTopic(\'' + esc(t).replace(/'/g, "\\'") + '\')" ' +
+              'class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition-colors ' +
+              (caFactTopic === t ? "bg-indigo-600 text-white border-indigo-600" : "bg-white text-slate-600 border-slate-300 hover:border-indigo-400") +
+              '">' + esc(t) + " (" + counts[t] + ")</button>"
+            ).join("");
+        }
+        const term = (document.getElementById("ca-fact-search") || {}).value || "";
+        const q = term.trim().toLowerCase();
+        let rows = all.filter((x) => caFactTopic === "ALL" || x.topic === caFactTopic);
+        if (q) rows = rows.filter((x) => (x.fact + " " + x.topic).toLowerCase().indexOf(q) >= 0);
+        const cnt = document.getElementById("ca-fact-count");
+        if (cnt) cnt.innerText = rows.length + " fact" + (rows.length === 1 ? "" : "s");
+        if (!all.length) {
+          list.innerHTML = '<p class="text-xs text-slate-500">The fact bank is not loaded in this build yet.</p>';
+          return;
+        }
+        const pg = (x) =>
+          x.page ? '<span class="text-[10px] text-slate-400 ml-1">p.' + x.page + "</span>" : "";
+        const bullet = (x) =>
+          '<div class="flex gap-2 text-xs text-slate-700 leading-relaxed pb-1">' +
+          '<span class="text-indigo-400 font-bold shrink-0">&bull;</span>' +
+          '<span>' + esc(x.fact) + pg(x) + "</span></div>";
+
+        let html = "";
+        let lastTopic = null;
+        let i2 = 0;
+        while (i2 < rows.length) {
+          const x = rows[i2];
+          // topic heading
+          if (x.topic !== lastTopic) {
+            html +=
+              '<div class="pt-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-indigo-700">' +
+              esc(x.topic) + "</div>";
+            lastTopic = x.topic;
+          }
+          // a story cluster: consecutive facts sharing a group id
+          if (x.g) {
+            const run = [];
+            while (i2 < rows.length && rows[i2].g === x.g) { run.push(rows[i2]); i2++; }
+            if (run.length > 1) {
+              html +=
+                '<div class="my-1.5 rounded-lg border border-indigo-200 bg-indigo-50/60 px-2.5 py-2">' +
+                '<div class="flex items-center gap-1.5 mb-1">' +
+                '<span class="text-[10px] font-bold uppercase tracking-wider text-indigo-700">' +
+                esc(x.gt || "Related") + "</span>" +
+                '<span class="text-[10px] text-indigo-400">' + run.length + " linked facts</span>" +
+                "</div>" + run.map(bullet).join("") + "</div>";
+            } else {
+              html += bullet(run[0]);
+            }
+            continue;
+          }
+          html += bullet(x);
+          i2++;
+        }
+        list.innerHTML = html;
+      }
+      function caFactSetTopic(t) { caFactTopic = t; renderFacts(); }
+
+      function openCaPage() {
+        const pg = document.getElementById("ca-page");
+        if (!pg) return;
+        if (!caPool().length) {
+          alert("The Current Affairs bank is not loaded in this build yet.");
+          return;
+        }
+        pg.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+        buildCaHub();
+        caShowTab("practice");
+        window.scrollTo({ top: 0 });
+      }
+      function closeCaPage() {
+        const pg = document.getElementById("ca-page");
+        if (pg) pg.classList.add("hidden");
+        document.body.style.overflow = "";
+      }
+
+      function buildCaHub() {
+        const pool = caPool();
+        if (!pool.length) return;
+
+        const scopes = [
+          ["all", "Everything", pool.length],
+          ["india", "India & World", pool.filter((x) => caScopeOf(x.key) === "india").length],
+          ["uk", "Uttarakhand", pool.filter((x) => caScopeOf(x.key) === "uk").length],
+          ["static", "Static GK (Unit 6)", pool.filter((x) => caScopeOf(x.key) === "static").length],
+          ["notes", "Notes Practice", pool.filter((x) => caScopeOf(x.key) === "notes").length],
+        ].filter((s) => s[2] > 0);
+
+        document.getElementById("ca-scope-row").innerHTML = scopes
+          .map(([id, label, n]) => {
+            const on = caState.scope === id;
+            return (
+              '<button type="button" onclick="caSetScope(\'' + id + '\')" ' +
+              'class="text-left px-3 py-2 rounded-lg border text-xs font-semibold transition-colors ' +
+              (on ? "bg-indigo-600 text-white border-indigo-600" : "bg-white text-slate-700 border-slate-300 hover:border-indigo-400") +
+              '"><div>' + esc(label) + '</div><div class="text-[10px] font-normal ' +
+              (on ? "text-indigo-100" : "text-slate-400") + '">' + n + " questions</div></button>"
+            );
+          })
+          .join("");
+
+        const inScope = pool.filter((x) => caState.scope === "all" || caScopeOf(x.key) === caState.scope);
+        const counts = {};
+        inScope.forEach((x) => (counts[x.month] = (counts[x.month] || 0) + 1));
+        const rankOf = (m) => {
+          const i = CA_MONTH_ORDER.indexOf(m);
+          return i < 0 ? 1000 : i;
+        };
+        const months = Object.keys(counts).sort(
+          (a, b) => rankOf(a) - rankOf(b) || a.localeCompare(b),
+        );
+        document.getElementById("ca-month-row").innerHTML = months
+          .map((m) => {
+            const on = caState.months.has(m);
+            return (
+              '<button type="button" onclick="caToggleMonth(\'' + esc(m) + '\')" ' +
+              'class="ca-month-chip px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition-colors ' +
+              (on ? "is-on" : "bg-white text-slate-600 border-slate-300 hover:border-indigo-400") + '">' +
+              esc(m) + " (" + counts[m] + ")</button>"
+            );
+          })
+          .join("");
+
+        // ---- topic chips ----
+        const tCounts = {};
+        inScope.forEach((x) => {
+          const tp = caTopicOf(x.q);
+          tCounts[tp] = (tCounts[tp] || 0) + 1;
+        });
+        const topics = Object.keys(tCounts).sort(
+          (a, b) => tCounts[b] - tCounts[a] || a.localeCompare(b),
+        );
+        const tRow = document.getElementById("ca-topic-row");
+        if (tRow) {
+          tRow.innerHTML = topics
+            .map((tp) => {
+              const on = caState.topics.has(tp);
+              return (
+                '<button type="button" onclick="caToggleTopic(\'' + esc(tp) + '\')" ' +
+                'class="px-2.5 py-1 rounded-lg border text-[11px] font-semibold transition-colors ' +
+                (on ? "bg-indigo-600 text-white border-indigo-600" : "bg-white text-slate-600 border-slate-300 hover:border-indigo-400") + '">' +
+                esc(tp) + " (" + tCounts[tp] + ")</button>"
+              );
+            })
+            .join("");
+        }
+
+        const lbl = document.getElementById("ca-chip-label");
+        if (lbl)
+          lbl.innerText =
+            caState.scope === "static" ? "Themes"
+              : caState.scope === "notes" ? "Sections"
+              : "Months";
+        const n = caFiltered().length;
+        document.getElementById("ca-available").innerText = n ? n + " available" : "pick at least one";
+      }
+      function caSetScope(s) { caState.scope = s; caState.months.clear(); caState.topics.clear(); buildCaHub(); }
+      function caToggleTopic(tp) {
+        if (caState.topics.has(tp)) caState.topics.delete(tp); else caState.topics.add(tp);
+        buildCaHub();
+      }
+      function caSelectAllTopics(on) {
+        const pool = caPool().filter((x) => caState.scope === "all" || caScopeOf(x.key) === caState.scope);
+        caState.topics.clear();
+        if (on) pool.forEach((x) => caState.topics.add(caTopicOf(x.q)));
+        buildCaHub();
+      }
+      function caToggleMonth(m) {
+        if (caState.months.has(m)) caState.months.delete(m); else caState.months.add(m);
+        buildCaHub();
+      }
+      function caSelectAllMonths(on) {
+        const pool = caPool().filter((x) => caState.scope === "all" || caScopeOf(x.key) === caState.scope);
+        caState.months.clear();
+        if (on) pool.forEach((x) => caState.months.add(x.month));
+        buildCaHub();
+      }
+      function caTopicOf(q) {
+        return (q && q.topic) ? q.topic : "Other";
+      }
+      function caFiltered() {
+        return caPool().filter(
+          (x) =>
+            (caState.scope === "all" || caScopeOf(x.key) === caState.scope) &&
+            (caState.months.size === 0 || caState.months.has(x.month)) &&
+            (caState.topics.size === 0 || caState.topics.has(caTopicOf(x.q))),
+        );
+      }
+      let caActive = false;
+      let caKey = "";
+      let caTitle = "";
+
+      function startCaPractice() {
+        const pool = caFiltered();
+        if (!pool.length) {
+          alert("Pick at least one month or section to practise.");
+          return;
+        }
+        const want = parseInt(document.getElementById("ca-count").value) || 0;
+        let qs = pool.map((x) => x.q);
+        if (want > 0 && want < qs.length) {
+          qs = shuffle(qs.slice()).slice(0, want);
+        } else if (want === 0) {
+          qs = shuffle(qs.slice());
+        }
+        clearInterval(timerInterval);
+        singleQuestionMode = false;
+        isPaused = false;
+        const po = document.getElementById("paused-overlay");
+        if (po) po.classList.add("hidden");
+        fullQuestions = JSON.parse(JSON.stringify(qs));
+        currentQuestions = fullQuestions.slice();
+        const scopeName =
+          caState.scope === "uk" ? "Uttarakhand"
+            : caState.scope === "india" ? "India & World"
+            : caState.scope === "static" ? "Static GK"
+            : "All";
+        const monthName =
+          caState.months.size === 0 || caState.months.size === 1
+            ? [...caState.months][0] || "all months"
+            : caState.months.size + " months";
+        selectionLabel = "Current Affairs \u2014 " + scopeName + ", " + monthName;
+        caActive = true;
+        caKey =
+          caState.scope === "uk" ? "paperCA_uk"
+            : caState.scope === "india" ? "paperCA_india"
+            : caState.scope === "static" ? "paperCA_static"
+            : "paperCA_all";
+        caTitle = "Current Affairs \u2014 " + scopeName + ", " + monthName;
+        currentIdx = 0;
+        responses = {}; confidence = {}; errorTags = {}; flagged = {};
+        reviewMode = false;
+        document.getElementById("result-layout").classList.add("hidden");
+        document.getElementById("review-controls").classList.add("hidden");
+        document.getElementById("start-layout").classList.add("hidden");
+        document.getElementById("main-layout").classList.remove("hidden");
+        document.getElementById("quiz-controls").classList.remove("hidden");
+        document.getElementById("start-question-count-badge").innerText = currentQuestions.length + " Questions";
+        closeCaPage();
+        beginExamNow();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function renderFlagButton() {
+        const btn = document.getElementById("btn-flag");
+        const icon = document.getElementById("flag-icon");
+        if (!btn) return;
+        const on = !!flagged[currentIdx];
+        btn.className =
+          "p-2 rounded-lg border transition-colors " +
+          (on
+            ? "bg-purple-600 text-white border-purple-600 hover:bg-purple-500"
+            : "bg-white text-slate-400 border-slate-300 hover:border-purple-400 hover:text-purple-600");
+        if (icon) {
+          icon.setAttribute("fill", on ? "currentColor" : "none");
+          icon.setAttribute("stroke", "currentColor");
+        }
+        btn.title = on
+          ? "Flagged as a doubt \u2014 click to remove"
+          : "Flag this question as a doubt";
+      }
+
+      function renderPalette() {
+        const grid = document.getElementById("palette-grid");
+        grid.innerHTML = "";
+        currentQuestions.forEach((_, idx) => {
+          const btn = document.createElement("button");
+          btn.innerText = idx + 1;
+          let btnStyle =
+            "w-9 h-9 font-bold rounded-lg text-xs border transition-all ";
+
+          if (idx === currentIdx) {
+            btnStyle += flagged[idx]
+              ? "bg-purple-600 text-white shadow ring-2 ring-indigo-400"
+              : "bg-indigo-600 text-white shadow ring-2 ring-indigo-400";
+          } else if (flagged[idx] && !reviewMode) {
+            btnStyle += "bg-purple-600 text-white";
+          } else if (reviewMode) {
+            if (responses[idx] === undefined) {
+              btnStyle += "bg-slate-100 text-slate-700 border-slate-200";
+            } else {
+              btnStyle +=
+                responses[idx] === currentQuestions[idx].answer
+                  ? "bg-emerald-600 text-white"
+                  : "bg-rose-600 text-white";
+            }
+          } else if (responses[idx] !== undefined) {
+            if (evaluationMode === "instant") {
+              btnStyle +=
+                responses[idx] === currentQuestions[idx].answer
+                  ? "bg-emerald-600 text-white"
+                  : "bg-rose-600 text-white";
+            } else {
+              btnStyle += "bg-emerald-600 text-white";
+            }
+          } else {
+            btnStyle +=
+              "bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200";
+          }
+
+          btn.className = btnStyle;
+          btn.onclick = () => {
+            currentIdx = idx;
+            renderQuestion();
+            renderPalette();
+          };
+          grid.appendChild(btn);
+        });
+        renderLegend();
+      }
+
+      function clearResponse() {
+        if (reviewMode) return;
+        if (evaluationMode === "instant" && responses[currentIdx] !== undefined)
+          return;
+        delete responses[currentIdx];
+        renderQuestion();
+        renderPalette();
+      }
+
+      function nextQuestion() {
+        if (currentIdx < currentQuestions.length - 1) {
+          currentIdx++;
+          renderQuestion();
+          renderPalette();
+        } else if (reviewMode) {
+          exitReviewMode();
+        } else if (singleQuestionMode) {
+          closeSingleQuestion();
+        } else {
+          finishExam();
+        }
+      }
+      function prevQuestion() {
+        if (currentIdx > 0) {
+          currentIdx--;
+          renderQuestion();
+          renderPalette();
+        }
+      }
+
+      // ---- dark mode ----
+      const THEME_KEY = "ukpyq_theme";
+      function applyChartTheme() {
+        if (typeof Chart === "undefined") return;
+        const dark = document.documentElement.classList.contains("dark");
+        Chart.defaults.color = dark ? "#9aa8bb" : "#475569";
+        Chart.defaults.borderColor = dark ? "#2a3648" : "#e2e8f0";
+      }
+      function toggleDark() {
+        const root = document.documentElement;
+        root.classList.toggle("dark");
+        try {
+          localStorage.setItem(
+            THEME_KEY,
+            root.classList.contains("dark") ? "dark" : "light",
+          );
+        } catch (e) {}
+        applyChartTheme();
+        const modal = document.getElementById("history-modal");
+        if (
+          modal &&
+          !modal.classList.contains("hidden") &&
+          typeof renderHistoryUI === "function"
+        ) {
+          try {
+            renderHistoryUI();
+          } catch (e) {}
+        }
+      }
+      document.addEventListener("DOMContentLoaded", applyChartTheme);
+
+      // ---- keyboard navigation: arrows move between questions, 1-4 / A-D pick an option ----
+      function goToQuestion(delta) {
+        const target = currentIdx + delta;
+        if (target < 0 || target >= currentQuestions.length) return;
+        currentIdx = target;
+        renderQuestion();
+        renderPalette();
+      }
+
+      document.addEventListener("keydown", function (e) {
+        const main = document.getElementById("main-layout");
+        if (!main || main.classList.contains("hidden")) return;
+        const t = e.target;
+        if (
+          t &&
+          (t.tagName === "INPUT" ||
+            t.tagName === "SELECT" ||
+            t.tagName === "TEXTAREA" ||
+            t.isContentEditable)
+        )
+          return;
+        if (e.altKey || e.ctrlKey || e.metaKey) return;
+
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+          e.preventDefault();
+          goToQuestion(1);
+        } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+          e.preventDefault();
+          goToQuestion(-1);
+        } else if (["1", "2", "3", "4"].indexOf(e.key) !== -1) {
+          e.preventDefault();
+          selectOption(parseInt(e.key, 10) - 1);
+        } else if (
+          e.key.length === 1 &&
+          "abcd".indexOf(e.key.toLowerCase()) !== -1
+        ) {
+          e.preventDefault();
+          selectOption("abcd".indexOf(e.key.toLowerCase()));
+        }
+      });
+
+      function togglePause() {
+        const overlay = document.getElementById("paused-overlay");
+        const btn = document.getElementById("btn-pause");
+        if (!overlay) return;
+        if (isPaused) {
+          isPaused = false;
+          overlay.classList.add("hidden");
+          if (btn) {
+            btn.innerHTML = "&#10074;&#10074;";
+            btn.title = "Pause the timer (P)";
+          }
+          startTimer();
+        } else {
+          isPaused = true;
+          clearInterval(timerInterval);
+          overlay.classList.remove("hidden");
+          if (btn) {
+            btn.innerHTML = "&#9654;";
+            btn.title = "Resume the timer (P)";
+          }
+        }
+      }
+
+      function startTimer() {
+        clearInterval(timerInterval);
+        timerInterval = setInterval(() => {
+          if (totalTime <= 0) {
+            clearInterval(timerInterval);
+            finishExam();
+          } else {
+            totalTime--;
+            let hrs = Math.floor(totalTime / 3600);
+            let mins = Math.floor((totalTime % 3600) / 60);
+            let secs = totalTime % 60;
+            document.getElementById("timer").innerText =
+              `${String(hrs).padStart(2, "0")}:${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+          }
+        }, 1000);
+      }
+
+      function renderResultInsights() {
+        const scored = currentQuestions
+          .map((q, i) => ({ q, i }))
+          .filter((x) => !x.q.deleted);
+        const total = scored.length;
+        const attempted = scored.filter((x) => responses[x.i] !== undefined).length;
+        const correct = scored.filter((x) => responses[x.i] === x.q.answer).length;
+        const wrong = attempted - correct;
+        const skipped = total - attempted;
+        const earned = correct;
+        const lost = wrong * 0.25;
+        const net = earned - lost;
+        const pct = (v) => (total ? ((v / total) * 100).toFixed(1) : "0.0");
+
+        // ---- attempt strategy ----
+        const strat = document.getElementById("strategy-body");
+        if (strat) {
+          const row = (label, value, cls) =>
+            '<div class="flex items-center justify-between py-1 border-b border-slate-100 last:border-0">' +
+            '<span class="text-slate-500">' + label + "</span>" +
+            '<span class="font-semibold ' + (cls || "text-slate-800") + '">' + value + "</span></div>";
+          let tip = "";
+          if (wrong > 0 && earned > 0) {
+            const share = ((lost / earned) * 100).toFixed(0);
+            tip =
+              '<p class="mt-2 text-[11px] text-slate-500">Wrong answers cost ' +
+              lost.toFixed(2) + " marks \u2014 that's " + share +
+              "% of what you earned.</p>";
+          } else if (wrong === 0 && attempted > 0) {
+            tip = '<p class="mt-2 text-[11px] text-emerald-600">No marks lost to negative marking.</p>';
+          }
+          strat.innerHTML =
+            row("Attempted", attempted + " / " + total + " (" + pct(attempted) + "%)") +
+            row("Marks from correct answers", "+" + earned, "text-emerald-600") +
+            row("Lost to negative marking", "\u2212" + lost.toFixed(2), wrong ? "text-rose-600" : "text-slate-400") +
+            row("Skipped", skipped, "text-amber-600") +
+            row("Net score", net.toFixed(2), "text-indigo-600") +
+            tip;
+        }
+
+        // ---- confidence breakdown ----
+        const cbox = document.getElementById("confidence-body");
+        if (cbox) {
+          const buckets = { sure: [0, 0], ruled: [0, 0], guess: [0, 0], untagged: [0, 0] };
+          scored.forEach((x) => {
+            if (responses[x.i] === undefined) return;
+            const c = confidence[x.i] || "untagged";
+            const b = buckets[c] || buckets.untagged;
+            b[0] += 1;
+            if (responses[x.i] === x.q.answer) b[1] += 1;
+          });
+          const names = { sure: "Sure", ruled: "Ruled out 2", guess: "Guess", untagged: "Not tagged" };
+          let rows = "";
+          let taggedCount = 0;
+          Object.keys(names).forEach((k) => {
+            const a = buckets[k][0], c = buckets[k][1];
+            if (!a) return;
+            if (k !== "untagged") taggedCount += a;
+            const acc = ((c / a) * 100).toFixed(0);
+            const netM = (c - (a - c) * 0.25).toFixed(2);
+            rows +=
+              '<tr class="border-b border-slate-100 last:border-0">' +
+              '<td class="py-1 pr-2 text-slate-600">' + names[k] + "</td>" +
+              '<td class="py-1 px-1 text-center font-semibold">' + a + "</td>" +
+              '<td class="py-1 px-1 text-center ' +
+              (c / a >= 0.7 ? "text-emerald-600" : c / a >= 0.4 ? "text-amber-600" : "text-rose-600") +
+              ' font-semibold">' + acc + "%</td>" +
+              '<td class="py-1 pl-1 text-center font-semibold text-indigo-600">' + netM + "</td></tr>";
+          });
+          if (!rows) {
+            cbox.innerHTML =
+              '<p class="text-slate-500">No answers recorded.</p>';
+          } else {
+            let note = "";
+            const g = buckets.guess, r = buckets.ruled;
+            if (g[0] + r[0] > 0) {
+              const gp = ((g[1] / Math.max(1, g[0])) * 100).toFixed(0);
+              note = '<p class="mt-2 text-[11px] text-slate-500">Your guesses landed at ' +
+                gp + "% accuracy. Negative marking is 0.25 per wrong answer, so a blind guess needs better than 20% to pay off.</p>";
+            } else if (taggedCount === 0) {
+              note =
+                '<p class="mt-2 text-[11px] text-slate-500">' +
+                (evaluationMode === "instant"
+                  ? "Confidence tagging is only available in Exam mode \u2014 practice mode shows the answer straight away, so tagging afterwards would not mean anything."
+                  : "Tag how sure you were on each question to see this breakdown.") +
+                "</p>";
+            }
+            cbox.innerHTML =
+              '<table class="w-full"><thead><tr class="text-[10px] uppercase tracking-wide text-slate-400">' +
+              '<th class="text-left font-semibold pb-1">When</th><th class="text-center font-semibold pb-1">Att</th>' +
+              '<th class="text-center font-semibold pb-1">Acc</th><th class="text-center font-semibold pb-1">Net</th>' +
+              "</tr></thead><tbody>" + rows + "</tbody></table>" + note;
+          }
+        }
+
+        // ---- weakness analysis: subject first, then the topics inside it ----
+        const wbox = document.getElementById("weakest-body");
+        if (wbox) {
+          const byCat = {}, bySub = {};
+          let answered = 0;
+          scored.forEach((x) => {
+            if (responses[x.i] === undefined) return;
+            answered++;
+            const cat = x.q.category || "(untagged)";
+            const sub = x.q.subtopic || cat;
+            const ok = responses[x.i] === x.q.answer;
+            if (!byCat[cat]) byCat[cat] = { a: 0, c: 0 };
+            byCat[cat].a++;
+            if (ok) byCat[cat].c++;
+            const k = cat + "||" + sub;
+            if (!bySub[k]) bySub[k] = { cat, sub, a: 0, c: 0 };
+            bySub[k].a++;
+            if (ok) bySub[k].c++;
+          });
+
+          let cats = Object.keys(byCat).map((t) => ({ t, a: byCat[t].a, c: byCat[t].c }));
+          const MIN = 3;
+          // If the paper is essentially one subject, analyse its topics instead.
+          let singleSubject = false;
+          if (cats.length <= 1) {
+            const subs = Object.values(bySub).map((s) => ({ t: s.sub, a: s.a, c: s.c }));
+            if (subs.length > 1) { cats = subs; singleSubject = true; }
+          }
+          let pool = cats.filter((r) => r.a >= MIN);
+          let note = "";
+          if (!pool.length) {
+            pool = cats;
+            note =
+              '<p class="text-[11px] text-slate-500 mb-1">Fewer than ' + MIN +
+              " questions per subject in this paper, so every subject is shown.</p>";
+          } else {
+            const hidden = cats.length - pool.length;
+            if (hidden > 0 && !singleSubject)
+              note =
+                '<p class="text-[11px] text-slate-500 mb-1">' + hidden +
+                " subject" + (hidden === 1 ? "" : "s") + " with under " + MIN +
+                " questions left out as too small to judge.</p>";
+          }
+
+          if (!answered) {
+            wbox.innerHTML = '<p class="text-slate-500">No answers recorded.</p>';
+          } else {
+            pool.sort((p, q2) => p.c / p.a - q2.c / q2.a || q2.a - p.a);
+            const rows = pool.slice(0, 6).map((r) => {
+              const acc = Math.round((r.c / r.a) * 100);
+              const cls = acc >= 70 ? "text-emerald-600" : acc >= 40 ? "text-amber-600" : "text-rose-600";
+              const bar = acc >= 70 ? "bg-emerald-500" : acc >= 40 ? "bg-amber-500" : "bg-rose-500";
+              // weakest topics inside this subject
+              const subs = (cats === byCat || Object.keys(byCat).length <= 1)
+                ? []
+                : Object.values(bySub)
+                .filter((s) => s.cat === r.t && s.c < s.a)
+                .sort((p, q2) => p.c / p.a - q2.c / q2.a || q2.a - p.a)
+                .slice(0, 3);
+              const subHtml = subs.length
+                ? '<div class="ml-1 mt-0.5 mb-1 space-y-0.5">' +
+                  subs
+                    .map(
+                      (s) =>
+                        '<div class="flex items-center justify-between text-[11px] text-slate-500">' +
+                        '<span class="truncate pr-2">&#8627; ' + esc(s.sub) + "</span>" +
+                        '<span class="whitespace-nowrap">' + s.c + "/" + s.a + "</span></div>",
+                    )
+                    .join("") +
+                  "</div>"
+                : "";
+              return (
+                '<div class="py-1.5 border-b border-slate-100 last:border-0">' +
+                '<div class="flex items-center justify-between">' +
+                '<span class="text-slate-700 font-medium truncate pr-2">' + esc(r.t) + "</span>" +
+                '<span class="font-semibold ' + cls + ' whitespace-nowrap">' + r.c + "/" + r.a +
+                " &middot; " + acc + "%</span></div>" +
+                '<div class="h-1 rounded bg-slate-100 mt-1 overflow-hidden">' +
+                '<div class="h-full ' + bar + '" style="width:' + acc + '%"></div></div>' +
+                subHtml +
+                "</div>"
+              );
+            });
+            wbox.innerHTML =
+              '<p class="text-[11px] text-slate-500 mb-1">' + answered +
+              " answered &middot; ranked by accuracy, " +
+              (singleSubject ? "topic by topic" : "subject by subject") + "</p>" + note + rows.join("");
+          }
+        }
+      }
+
+      function finishExam() {
+        if (confirm("Submit test and finalize results?")) {
+          clearInterval(timerInterval);
+          isPaused = false;
+          const po2 = document.getElementById("paused-overlay");
+          if (po2) po2.classList.add("hidden");
+          let attempted = 0,
+            correct = 0,
+            wrong = 0;
+
+          currentQuestions.forEach((q, idx) => {
+            if (q.deleted) return; // cancelled by the Commission - not scored
+            if (responses[idx] !== undefined) {
+              attempted++;
+              if (responses[idx] === q.answer) correct++;
+              else wrong++;
+            }
+          });
+
+          const elapsed = allocatedDurationSecs - totalTime;
+          let spentHrs = Math.floor(elapsed / 3600),
+            spentMins = Math.floor((elapsed % 3600) / 60),
+            spentSecs = elapsed % 60;
+          const formattedTime = `${String(spentHrs).padStart(2, "0")}:${String(spentMins).padStart(2, "0")}:${String(spentSecs).padStart(2, "0")}`;
+          const totalMarks = currentQuestions.filter((q) => !q.deleted).length * 1;
+          const netScore = correct * 1 - wrong * 0.25;
+          const pct = Math.max(0, (netScore / totalMarks) * 100).toFixed(2);
+
+          document.getElementById("quiz-controls").classList.add("hidden");
+          document.getElementById("main-layout").classList.add("hidden");
+          document.getElementById("paper-select").disabled = true;
+          reviewMode = false;
+          document.getElementById("review-controls").classList.add("hidden");
+
+          document.getElementById("stat-attempted").innerText = attempted;
+          document.getElementById("stat-correct").innerText = correct;
+          document.getElementById("stat-wrong").innerText = wrong;
+          document.getElementById("stat-time-taken").innerText = formattedTime;
+          document.getElementById("stat-percentage").innerText = `${pct}%`;
+          document.getElementById("stat-score").innerText = netScore.toFixed(2);
+
+          const sel = document.getElementById("paper-select");
+          const currentPaperKey = caActive ? caKey : sel.value;
+          const optText = sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].text : "";
+          const baseTitle = optText.replace(/\s*\(\d+\s*Qs?\)\s*$/, "");
+          const currentPaperTitle = caActive
+            ? caTitle
+            : selectionLabel
+              ? baseTitle + " \u2014 " + selectionLabel
+              : optText;
+
+          renderResultInsights();
+          renderErrorTagSummary();
+          renderFlaggedSummary();
+
+          // Record per-question outcomes for coverage & mastery
+          recordQuestionProgress();
+
+          // Save attempt with its unique paperKey identifier
+          saveAttemptToStorage({
+            timestamp: Date.now(),
+            date: new Date().toLocaleString("en-IN", {
+              dateStyle: "short",
+              timeStyle: "short",
+            }),
+            paperKey: currentPaperKey,
+            paperTitle: currentPaperTitle,
+            score: parseFloat(netScore.toFixed(2)),
+            totalMarks: totalMarks,
+            percentage: parseFloat(pct),
+            correct: correct,
+            wrong: wrong,
+            timeTaken: formattedTime,
+            flaggedCount: Object.keys(flagged).length,
+            subs: (function () {
+              const out = {};
+              currentQuestions.forEach((qq, idx) => {
+                if (responses[idx] === undefined) return;
+                const t = qq.subtopic || qq.category || "(untagged)";
+                if (!out[t]) out[t] = { a: 0, c: 0 };
+                out[t].a += 1;
+                if (responses[idx] === qq.answer) out[t].c += 1;
+              });
+              return out;
+            })(),
+          });
+
+          buildReviewUI();
+          document.getElementById("result-layout").classList.remove("hidden");
+        }
+      }
+
+      function toggleReviewSection() {
+        const rev = document.getElementById("review-section");
+        rev.classList.toggle("hidden");
+        if (!rev.classList.contains("hidden"))
+          window.scrollTo({ top: rev.offsetTop - 20, behavior: "smooth" });
+      }
+
+      function setErrorTag(idx, k) {
+        errorTags[idx] = errorTags[idx] === k ? undefined : k;
+        if (errorTags[idx] === undefined) delete errorTags[idx];
+        buildReviewUI();
+        renderErrorTagSummary();
+      }
+      function renderFlaggedSummary() {
+        const box = document.getElementById("flagged-body");
+        if (!box) return;
+        const idxs = Object.keys(flagged)
+          .map(Number)
+          .filter((i) => currentQuestions[i] && !currentQuestions[i].deleted)
+          .sort((a, b) => a - b);
+        if (!idxs.length) {
+          box.innerHTML =
+            '<p class="text-slate-500">You did not flag any question. Use the bookmark on any question during a test to mark a doubt.</p>';
+          return;
+        }
+        box.innerHTML =
+          '<p class="text-slate-600 mb-2">' + idxs.length +
+          (idxs.length === 1 ? " question" : " questions") +
+          " \u2014 worth revisiting before your next attempt.</p>" +
+          '<div class="flex flex-wrap gap-1.5">' +
+          idxs
+            .map((i) => {
+              const correct = responses[i] === currentQuestions[i].answer;
+              const skipped = responses[i] === undefined;
+              const cls = skipped
+                ? "bg-slate-100 text-slate-600 border-slate-300"
+                : correct
+                  ? "bg-emerald-50 text-emerald-700 border-emerald-300"
+                  : "bg-rose-50 text-rose-700 border-rose-300";
+              return (
+                '<button type="button" onclick="jumpToReview(' + i + ')" ' +
+                'title="Open this question in review" ' +
+                'class="px-2 py-1 rounded-lg border text-[11px] font-semibold hover:ring-2 hover:ring-indigo-300 transition-all ' + cls +
+                '">Q' + (i + 1) + "</button>"
+              );
+            })
+            .join("") + "</div>";
+      }
+
+      function renderErrorTagSummary() {
+        const box = document.getElementById("errortag-body");
+        if (!box) return;
+        const names = { concept: "Concept gap", recall: "Recall failure", misread: "Misread the question", silly: "Silly slip", time: "Ran out of time" };
+        const counts = {};
+        Object.keys(errorTags).forEach((k) => {
+          const v = errorTags[k];
+          if (v) counts[v] = (counts[v] || 0) + 1;
+        });
+        const keys = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+        if (!keys.length) {
+          box.innerHTML =
+            '<p class="text-slate-500">Open the answer review and tag each wrong answer to see where your mistakes come from.</p>';
+          return;
+        }
+        const total = keys.reduce((s, k) => s + counts[k], 0);
+        box.innerHTML =
+          keys
+            .map((k) => {
+              const pct = ((counts[k] / total) * 100).toFixed(0);
+              return (
+                '<div class="flex items-center justify-between py-1 border-b border-slate-100 last:border-0">' +
+                '<span class="text-slate-700">' + names[k] + "</span>" +
+                '<span class="font-semibold text-rose-600">' + counts[k] + " (" + pct + "%)</span></div>"
+              );
+            })
+            .join("") +
+          '<p class="mt-2 text-[11px] text-slate-500">' +
+          (counts["concept"]
+            ? "Most of your losses are concept gaps \u2014 revision will pay off more than more practice."
+            : counts["silly"] || counts["misread"]
+              ? "Most of your losses are slips, not gaps \u2014 slow down and read the stem twice."
+              : "Keep tagging to see the pattern.") +
+          "</p>";
+      }
+
+      function buildReviewUI() {
+        const container = document.getElementById("review-list-container");
+        container.innerHTML = "";
+
+        currentQuestions.forEach((q, idx) => {
+          const userChoice = responses[idx];
+          const isCorrect = userChoice === q.answer;
+          const isSkipped = userChoice === undefined;
+          const item = document.createElement("div");
+          item.className = "pt-5 first:pt-0";
+
+          let optionsHTML = "";
+          q.options.forEach((opt, optIdx) => {
+            let style = "border-slate-200 bg-white text-slate-700";
+            let badge = "";
+            if (optIdx === q.answer) {
+              style =
+                "border-emerald-500 bg-emerald-50 text-emerald-900 font-medium";
+              badge = `<span class="ml-auto text-xs font-bold text-emerald-600 bg-emerald-100 px-2 py-0.5 rounded">Correct</span>`;
+            } else if (!isSkipped && userChoice === optIdx) {
+              style = "border-rose-400 bg-rose-50 text-rose-900";
+              badge = `<span class="ml-auto text-xs font-bold text-rose-600 bg-rose-100 px-2 py-0.5 rounded">Your Choice</span>`;
+            }
+            optionsHTML += `<div class="flex items-center p-3 rounded-xl border text-xs sm:text-sm ${style}"><span>${String.fromCharCode(65 + optIdx)}. ${opt}</span>${badge}</div>`;
+          });
+
+          item.innerHTML = `
+                    <div class="flex justify-between items-center mb-2">
+                        <div class="flex items-center gap-2"><span class="text-slate-400 font-bold text-xs">#${idx + 1}</span><span class="text-xs bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded">${q.category}</span></div>
+                        <div>${isSkipped ? '<span class="bg-slate-100 text-slate-600 text-xs px-2 py-0.5 rounded font-semibold">Skipped</span>' : isCorrect ? '<span class="bg-emerald-100 text-emerald-800 text-xs px-2 py-0.5 rounded font-semibold">Correct</span>' : '<span class="bg-rose-100 text-rose-800 text-xs px-2 py-0.5 rounded font-semibold">Wrong</span>'}</div>
+                    </div>
+                    <p class="text-sm sm:text-base font-medium text-slate-900 mb-3 whitespace-pre-line">${q.question}</p>
+                    <div class="space-y-2 mb-3">${optionsHTML}</div>
+                    <div class="bg-slate-50 border rounded-xl p-3 text-xs sm:text-sm text-slate-600"><strong>Explanation:</strong> ${q.explanation}</div>
+                    ${(!isCorrect && !isSkipped) ? `<div class="mt-3">
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">Why did this go wrong?</p>
+                        <div class="flex flex-wrap gap-2">${["concept","recall","misread","silly","time"].map(k=>{
+                          const on = errorTags[idx]===k;
+                          const label = {concept:"Concept",recall:"Recall",misread:"Misread",silly:"Silly",time:"Time"}[k];
+                          return `<button type="button" onclick="setErrorTag(${idx},'${k}')" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition-colors ${on?"bg-rose-600 text-white border-rose-600":"bg-white text-slate-600 border-slate-300 hover:border-rose-400"}">${label}</button>`;
+                        }).join("")}</div>
+                    </div>` : ""}
+                `;
+          container.appendChild(item);
+        });
+      }
+
+      // --- Individual Paper Analytics & LocalStorage Management ---
+
+      function populateHistoryFilterDropdown() {
+        const filterSelect = document.getElementById("history-paper-filter");
+        const mainPaperSelect = document.getElementById("paper-select");
+        filterSelect.innerHTML = `<option value="ALL">All Papers (Cumulative View)</option>`;
+
+        Array.from(mainPaperSelect.options).forEach((opt) => {
+          const optElem = document.createElement("option");
+          optElem.value = opt.value;
+          optElem.innerText = opt.innerText;
+          filterSelect.appendChild(optElem);
+        });
+      }
+
+      /* ---------- Question-level progress & mastery ---------- */
+      const PROG_KEY = "ukpyq_question_progress_v1";
+
+      function loadProgress() {
+        try {
+          return JSON.parse(localStorage.getItem(PROG_KEY) || "{}");
+        } catch (e) {
+          return {};
+        }
+      }
+      function saveProgress(p) {
+        try {
+          localStorage.setItem(PROG_KEY, JSON.stringify(p));
+        } catch (e) {}
+      }
+
+      function recordQuestionProgress() {
+        const sel = document.getElementById("paper-select");
+        if (!currentQuestions || !currentQuestions.length) return;
+        const pk = caActive ? caKey : sel ? sel.value : "";
+        if (!pk) return;
+        const now = Date.now();
+        const p = loadProgress();
+        currentQuestions.forEach((q, idx) => {
+          if (responses[idx] === undefined) return;
+          const qid = q.id !== undefined ? q.id : idx;
+          const k = pk + "#" + qid;
+          const e = p[k] || { s: 0, c: 0, t: 0, sub: "", top: "" };
+          e.s += 1;
+          if (responses[idx] === q.answer) e.c += 1;
+          e.t = now;
+          if (q.category) e.sub = q.category;
+          if (q.subtopic) e.top = q.subtopic;
+          p[k] = e;
+        });
+        saveProgress(p);
+      }
+
+      const isCAPaper = (k) => /^paperCA_/.test(String(k || ""));
+      function mainProgress() {
+        const p = loadProgress();
+        const out = {};
+        Object.keys(p).forEach((k) => {
+          if (!isCAPaper(String(k).split("#")[0])) out[k] = p[k];
+        });
+        return out;
+      }
+      function mainHistory() {
+        return JSON.parse(localStorage.getItem("examHistory") || "[]").filter(
+          (r) => !isCAPaper(r.paperKey),
+        );
+      }
+
+      function bankTotals() {
+        const bySubject = {};
+        let total = 0;
+        Object.keys(testPapers).forEach((k) => {
+          if (isCAPaper(k)) return;
+          testPapers[k].forEach((q) => {
+            total += 1;
+            const sub = q.category || "Other";
+            bySubject[sub] = (bySubject[sub] || 0) + 1;
+          });
+        });
+        return { total: total, bySubject: bySubject };
+      }
+
+      function progBarClass(pct) {
+        if (pct >= 75) return "bg-emerald-500";
+        if (pct >= 50) return "bg-amber-500";
+        return "bg-rose-500";
+      }
+
+      function renderProgressUI() {
+        const p = mainProgress();
+        const keys = Object.keys(p);
+        const seen = keys.length;
+        let attempts = 0,
+          correct = 0;
+        keys.forEach((k) => {
+          attempts += p[k].s || 0;
+          correct += p[k].c || 0;
+        });
+        const bt = bankTotals();
+        const total = bt.total;
+        const covPct = total ? (seen / total) * 100 : 0;
+        const accPct = attempts ? (correct / attempts) * 100 : 0;
+
+        document.getElementById("prog-coverage").innerText =
+          covPct.toFixed(1) + "%";
+        document.getElementById("prog-seen").innerText =
+          seen.toLocaleString("en-IN");
+        document.getElementById("prog-accuracy").innerText =
+          accPct.toFixed(1) + "%";
+        document.getElementById("prog-attempts").innerText =
+          attempts.toLocaleString("en-IN");
+        document.getElementById("prog-coverage-bar").style.width =
+          Math.min(100, covPct) + "%";
+        document.getElementById("prog-coverage-label").innerText =
+          seen.toLocaleString("en-IN") +
+          " of " +
+          total.toLocaleString("en-IN") +
+          " questions";
+        document.getElementById("prog-hint").innerText =
+          seen === 0
+            ? "Take your first test — coverage and accuracy build up automatically."
+            : covPct < 25
+              ? "Early days: build coverage first, accuracy will follow."
+              : accPct < 50
+                ? "Good coverage — now convert it into accuracy by revising your wrong answers."
+                : "Strong coverage and accuracy. Keep revising to hold it.";
+
+        const subj = {};
+        keys.forEach((k) => {
+          const e = p[k];
+          const sub = e.sub || "Other";
+          if (!subj[sub]) subj[sub] = { seen: 0, att: 0, cor: 0 };
+          subj[sub].seen += 1;
+          subj[sub].att += e.s || 0;
+          subj[sub].cor += e.c || 0;
+        });
+        const rows = Object.keys(subj)
+          .map((sub) => ({
+            sub: sub,
+            seen: subj[sub].seen,
+            att: subj[sub].att,
+            cor: subj[sub].cor,
+            acc: subj[sub].att ? (subj[sub].cor / subj[sub].att) * 100 : 0,
+            tot: bt.bySubject[sub] || 0,
+          }))
+          .sort((a, b) => b.tot - a.tot || a.acc - b.acc);
+
+        const list = document.getElementById("prog-subject-list");
+        if (!rows.length) {
+          list.innerHTML =
+            '<p class="text-xs text-slate-400">No attempts recorded yet.</p>';
+        } else {
+          list.innerHTML = rows
+            .map((r) => {
+              const col =
+                r.acc >= 75
+                  ? "text-emerald-600"
+                  : r.acc >= 50
+                    ? "text-amber-600"
+                    : "text-rose-600";
+              return (
+                "<div>" +
+                '<div class="flex justify-between text-xs mb-1 gap-2">' +
+                '<span class="font-semibold text-slate-700 truncate">' +
+                r.sub +
+                "</span>" +
+                '<span class="text-slate-500 whitespace-nowrap">' +
+                r.seen +
+                "/" +
+                r.tot +
+                ' seen &middot; <b class="' +
+                col +
+                '">' +
+                r.acc.toFixed(0) +
+                "%</b></span>" +
+                "</div>" +
+                '<div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">' +
+                '<div class="h-full ' +
+                progBarClass(r.acc) +
+                ' rounded-full" style="width:' +
+                Math.min(100, r.acc) +
+                '%"></div>' +
+                "</div></div>"
+              );
+            })
+            .join("");
+        }
+
+        const top = {};
+        keys.forEach((k) => {
+          const e = p[k];
+          if (!e.top) return;
+          if (!top[e.top]) top[e.top] = { att: 0, cor: 0 };
+          top[e.top].att += e.s || 0;
+          top[e.top].cor += e.c || 0;
+        });
+        // a topic qualifies on its OWN total attempts, not on each question being repeated
+        const weak = Object.keys(top)
+          .filter((t) => top[t].att >= 5)
+          .map((t) => ({
+            t: t,
+            att: top[t].att,
+            cor: top[t].cor,
+            acc: (top[t].cor / top[t].att) * 100,
+          }))
+          .sort((a, b) => a.acc - b.acc)
+          .slice(0, 5);
+        const wl = document.getElementById("prog-weak-list");
+        if (!weak.length) {
+          wl.innerHTML =
+            '<p class="text-xs text-slate-400">Attempt at least 5 questions in a topic to surface it as a weak area.</p>';
+        } else {
+          wl.innerHTML = weak
+            .map(
+              (w) =>
+                '<div class="flex justify-between items-center text-xs bg-rose-50/60 border border-rose-100 rounded-lg px-2.5 py-1.5 gap-2">' +
+                '<span class="font-semibold text-slate-700 truncate">' +
+                w.t +
+                "</span>" +
+                '<span class="text-rose-600 font-bold whitespace-nowrap">' +
+                w.acc.toFixed(0) +
+                "% &middot; " +
+                w.cor +
+                "/" +
+                w.att +
+                " answers" +
+                "</span>" +
+                "</div>",
+            )
+            .join("");
+        }
+      }
+
+      function toggleProgressModal() {
+        const m = document.getElementById("progress-modal");
+        m.classList.toggle("hidden");
+        if (!m.classList.contains("hidden")) renderProgressUI();
+      }
+
+      // ---- progress backup: export / import ----
+      function exportProgress() {
+        try {
+          const payload = {
+            app: "ukpsc-test-engine",
+            exportedAt: new Date().toISOString(),
+            examHistory: JSON.parse(localStorage.getItem("examHistory") || "[]"),
+            questionProgress: JSON.parse(localStorage.getItem(PROG_KEY) || "{}"),
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+          const a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "ukpsc-progress-" + new Date().toISOString().slice(0, 10) + ".json";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(a.href);
+          alert("Backup downloaded. Keep this file safe - it holds all your attempts and question progress.");
+        } catch (e) {
+          alert("Could not create the backup: " + e.message);
+        }
+      }
+
+      function importProgress(ev) {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          try {
+            const data = JSON.parse(reader.result);
+            if (!data || (!data.examHistory && !data.questionProgress)) {
+              alert("That file does not look like an progress backup.");
+              return;
+            }
+            const hist = Array.isArray(data.examHistory) ? data.examHistory.length : 0;
+            const prog = data.questionProgress ? Object.keys(data.questionProgress).length : 0;
+            if (!confirm("Restore this backup?\n\n" + hist + " attempts and " + prog + " tracked questions will replace what is currently saved.")) return;
+            localStorage.setItem("examHistory", JSON.stringify(data.examHistory || []));
+            localStorage.setItem(PROG_KEY, JSON.stringify(data.questionProgress || {}));
+            alert("Backup restored. Reloading...");
+            location.reload();
+          } catch (e) {
+            alert("Could not read that file: " + e.message);
+          }
+        };
+        reader.readAsText(file);
+        ev.target.value = "";
+      }
+
+      function resetProgress() {
+        if (
+          confirm(
+            "Reset all question-level progress? Your attempt history will be kept.",
+          )
+        ) {
+          localStorage.removeItem(PROG_KEY);
+          renderProgressUI();
+        }
+      }
+
+      function saveAttemptToStorage(rec) {
+        let history = JSON.parse(localStorage.getItem("examHistory") || "[]");
+        history.unshift(rec);
+        localStorage.setItem("examHistory", JSON.stringify(history));
+      }
+
+      function deleteHistoryItem(actualIndex) {
+        if (confirm("Delete this test attempt record?")) {
+          let history = JSON.parse(localStorage.getItem("examHistory") || "[]");
+          history.splice(actualIndex, 1);
+          localStorage.setItem("examHistory", JSON.stringify(history));
+          renderHistoryUI();
+        }
+      }
+
+      function clearAllHistory() {
+        if (
+          confirm(
+            "Warning: This will delete all your recorded progress & attempts. Continue?",
+          )
+        ) {
+          localStorage.removeItem("examHistory");
+          renderHistoryUI();
+        }
+      }
+
+      function toggleHistoryModal() {
+        const modal = document.getElementById("history-modal");
+        modal.classList.toggle("hidden");
+        if (!modal.classList.contains("hidden")) {
+          // Set default filter to currently selected paper
+          const currentVal = document.getElementById("paper-select").value;
+          document.getElementById("history-paper-filter").value =
+            currentVal || "ALL";
+          renderHistoryUI();
+        }
+      }
+
+      function renderHistoryUI() {
+        const fullHistory = JSON.parse(
+          localStorage.getItem("examHistory") || "[]",
+        );
+        const selectedFilter = document.getElementById(
+          "history-paper-filter",
+        ).value;
+        const tbody = document.getElementById("history-table-body");
+        const emptyMsg = document.getElementById("no-history-msg");
+        tbody.innerHTML = "";
+
+        // Filter history records based on selected paper
+        let filteredHistory = [];
+        fullHistory.forEach((item, originalIdx) => {
+          if (isCAPaper(item.paperKey)) return; // CA attempts live in their own panel
+          if (selectedFilter === "ALL" || item.paperKey === selectedFilter) {
+            filteredHistory.push({ ...item, originalIdx });
+          }
+        });
+
+        if (filteredHistory.length === 0) {
+          emptyMsg.classList.remove("hidden");
+          document.getElementById("hist-total-tests").innerText = "0";
+          document.getElementById("hist-latest-score").innerText = "0.00";
+          document.getElementById("hist-progress-diff").innerText = "—";
+          document.getElementById("hist-progress-diff").className =
+            "text-lg font-bold text-slate-400";
+          document.getElementById("hist-best-score").innerText = "0.00";
+          renderChart([], [], [], selectedFilter);
+          return;
+        }
+
+        emptyMsg.classList.add("hidden");
+
+        // --- topic filter: rebuild the option list from this paper's attempts ---
+        const topicSel = document.getElementById("history-topic-filter");
+        if (topicSel) {
+          const prevTopic = topicSel.value || "ALL";
+          const topics = new Set();
+          filteredHistory.forEach((it) => {
+            if (it.subs) Object.keys(it.subs).forEach((t) => topics.add(t));
+          });
+          const list = [...topics].sort();
+          topicSel.innerHTML =
+            '<option value="ALL">All Topics</option>' +
+            list.map((t) => '<option value="' + esc(t) + '">' + esc(t) + "</option>").join("");
+          topicSel.value = list.indexOf(prevTopic) >= 0 ? prevTopic : "ALL";
+        }
+
+        // --- if a topic is selected, every attempt is re-expressed in that topic ---
+        const chosenTopic = topicSel ? topicSel.value : "ALL";
+        if (chosenTopic !== "ALL") {
+          filteredHistory = filteredHistory.filter(
+            (it) => it.subs && it.subs[chosenTopic] && it.subs[chosenTopic].a > 0,
+          );
+          filteredHistory.forEach((it) => {
+            const s = it.subs[chosenTopic];
+            it._fullScore = it.score;
+            it._fullTotal = it.totalMarks;
+            it.score = parseFloat((s.c - (s.a - s.c) * 0.25).toFixed(2));
+            it.totalMarks = s.a;
+            it.correct = s.c;
+            it.wrong = s.a - s.c;
+            it.percentage = parseFloat(((s.c / s.a) * 100).toFixed(2));
+          });
+          if (!filteredHistory.length) {
+            emptyMsg.classList.remove("hidden");
+            renderChart([], [], [], selectedFilter);
+            return;
+          }
+        }
+
+        let bestAttempt = filteredHistory[0];
+        filteredHistory.forEach((item) => {
+          if (item.percentage > bestAttempt.percentage) bestAttempt = item;
+        });
+
+        const latestAttempt = filteredHistory[0];
+        document.getElementById("hist-total-tests").innerText =
+          filteredHistory.length;
+        document.getElementById("hist-latest-score").innerText =
+          `${latestAttempt.score} / ${latestAttempt.totalMarks}`;
+        document.getElementById("hist-best-score").innerText =
+          `${bestAttempt.score} / ${bestAttempt.totalMarks}`;
+
+        // Calculate progress difference between latest and previous attempt
+        const diffElem = document.getElementById("hist-progress-diff");
+        if (filteredHistory.length >= 2) {
+          const previousAttempt = filteredHistory[1];
+          const pctDiff = (
+            latestAttempt.percentage - previousAttempt.percentage
+          ).toFixed(1);
+
+          if (pctDiff > 0) {
+            diffElem.innerText = `+${pctDiff} pts`;
+            diffElem.className = "text-lg font-bold text-emerald-600";
+          } else if (pctDiff < 0) {
+            diffElem.innerText = `${pctDiff} pts`;
+            diffElem.className = "text-lg font-bold text-rose-600";
+          } else {
+            diffElem.innerText = `No change`;
+            diffElem.className = "text-lg font-bold text-slate-500";
+          }
+        } else {
+          diffElem.innerText = "Initial Attempt";
+          diffElem.className = "text-sm font-semibold text-slate-500";
+        }
+
+        // Populate Table
+        filteredHistory.forEach((item) => {
+          const row = document.createElement("tr");
+          row.className = "hover:bg-slate-50 transition-colors";
+          row.innerHTML = `
+                    <td class="py-2 px-2.5 text-xs text-slate-500 font-mono">${item.date}</td>
+                    <td class="py-2 px-2.5 font-medium text-slate-800 max-w-[200px] truncate">${item.paperTitle}</td>
+                    <td class="py-2 px-2.5 text-center font-bold text-indigo-600">${item.score} / ${item.totalMarks}</td>
+                    <td class="py-2 px-2.5 text-center font-bold ${item.percentage >= 60 ? "text-emerald-600" : "text-rose-600"}">${item.percentage}%</td>
+                    <td class="py-2 px-2.5 text-center text-xs text-slate-500">${item.correct}C / ${item.wrong}W</td>
+                    <td class="py-2 px-2.5 text-center">
+                        <button onclick="deleteHistoryItem(${item.originalIdx})" class="text-rose-500 hover:text-rose-700 text-xs font-semibold px-2 py-0.5 rounded hover:bg-rose-50">Delete</button>
+                    </td>
+                `;
+          tbody.appendChild(row);
+        });
+
+        // Prepare Chronological Data for Progress Chart (Oldest to Newest)
+        const chronologicalData = [...filteredHistory].reverse();
+        const labels = chronologicalData.map(
+          (item, idx) => `Attempt ${idx + 1}`,
+        );
+        const scores = chronologicalData.map((item) => item.score);
+        const percentages = chronologicalData.map((item) => item.percentage);
+
+        renderChart(labels, scores, percentages, selectedFilter);
+        renderHistorySubtopicBreakdown(
+          selectedFilter === "ALL" ? "" : selectedFilter,
+        );
+      }
+
+      function renderHistorySubtopicBreakdown(paperKey) {
+        const el = document.getElementById("history-subtopic-list");
+        if (!el) return;
+
+        const hist = mainHistory();
+        const recs = hist.filter(
+          (r) => paperKey === "" || r.paperKey === paperKey,
+        );
+        const withSubs = recs.filter(
+          (r) => r.subs && Object.keys(r.subs).length > 0,
+        );
+
+        let rows = [];
+        let mode = "cumulative";
+
+        if (withSubs.length) {
+          mode = "attempt";
+          const latest = withSubs[0];
+          const prev = withSubs[1];
+          rows = Object.keys(latest.subs)
+            .map((t) => {
+              const a = latest.subs[t].a || 0;
+              const c = latest.subs[t].c || 0;
+              const acc = a ? (c / a) * 100 : 0;
+              let delta = null;
+              if (prev && prev.subs[t] && (prev.subs[t].a || 0) > 0) {
+                delta = acc - (prev.subs[t].c / prev.subs[t].a) * 100;
+              }
+              return { t: t, att: a, cor: c, acc: acc, delta: delta };
+            })
+            .sort((x, y) => x.acc - y.acc);
+        } else {
+          const prog = loadProgress();
+          const agg = {};
+          Object.keys(prog).forEach((k) => {
+            if (!k.startsWith(paperKey + "#")) return;
+            const e = prog[k];
+            const t = e.top || "(untagged)";
+            if (!agg[t]) agg[t] = { att: 0, cor: 0 };
+            agg[t].att += e.s || 0;
+            agg[t].cor += e.c || 0;
+          });
+          rows = Object.keys(agg)
+            .map((t) => ({
+              t: t,
+              att: agg[t].att,
+              cor: agg[t].cor,
+              acc: agg[t].att ? (agg[t].cor / agg[t].att) * 100 : 0,
+              delta: null,
+            }))
+            .sort((x, y) => x.acc - y.acc);
+        }
+
+        if (!rows.length) {
+          el.innerHTML =
+            '<p class="text-xs text-slate-400">No sub-topic data for this paper yet - take a test and it will appear here.</p>';
+          return;
+        }
+
+        el.innerHTML =
+          rows
+            .map((r) => {
+              const cls =
+                r.acc >= 75
+                  ? "text-emerald-600"
+                  : r.acc >= 50
+                    ? "text-amber-600"
+                    : "text-rose-600";
+              const bar =
+                r.acc >= 75
+                  ? "bg-emerald-500"
+                  : r.acc >= 50
+                    ? "bg-amber-500"
+                    : "bg-rose-500";
+              let d = "";
+              if (r.delta !== null && Math.abs(r.delta) >= 0.5) {
+                const up = r.delta > 0;
+                d =
+                  ' <span class="' +
+                  (up ? "text-emerald-600" : "text-rose-600") +
+                  ' font-bold">' +
+                  (up ? "\u25B2 +" : "\u25BC ") +
+                  r.delta.toFixed(0) +
+                  "</span>";
+              }
+              return (
+                '<div><div class="flex justify-between text-xs mb-1 gap-2">' +
+                '<span class="font-semibold text-slate-700 truncate">' +
+                r.t +
+                "</span>" +
+                '<span class="text-slate-500 whitespace-nowrap">' +
+                r.cor +
+                "/" +
+                r.att +
+                ' &middot; <b class="' +
+                cls +
+                '">' +
+                r.acc.toFixed(0) +
+                "%</b>" +
+                d +
+                "</span></div>" +
+                '<div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden"><div class="h-full ' +
+                bar +
+                ' rounded-full" style="width:' +
+                Math.min(100, r.acc) +
+                '%"></div></div></div>'
+              );
+            })
+            .join("") +
+          '<p class="text-[11px] text-slate-400 pt-1">' +
+          (mode === "attempt"
+            ? "Latest attempt per sub-topic, with change vs your previous attempt (\u25B2 up, \u25BC down)."
+            : "Cumulative across all attempts. Per-attempt comparison starts from your next test.") +
+          "</p>";
+      }
+
+      function renderChart(labels, scores, percentages, selectedFilter) {
+        const ctx = document.getElementById("progressChart").getContext("2d");
+        const titleElem = document.getElementById("chart-title");
+
+        titleElem.innerText =
+          selectedFilter === "ALL"
+            ? "Cumulative Performance Trend Across All Papers"
+            : `Progress Trajectory: ${document.querySelector(`#paper-select option[value="${selectedFilter}"]`)?.text || selectedFilter}`;
+
+        if (progressChartInstance) {
+          progressChartInstance.destroy();
+        }
+
+        if (labels.length === 0) {
+          return;
+        }
+
+        progressChartInstance = new Chart(ctx, {
+          type: "line",
+          data: {
+            labels: labels,
+            datasets: [
+              {
+                label: "Score Obtained",
+                data: scores,
+                borderColor: "#4f46e5", // Indigo-600
+                backgroundColor: "rgba(79, 70, 229, 0.1)",
+                borderWidth: 2.5,
+                fill: true,
+                tension: 0.3,
+                yAxisID: "y",
+              },
+              {
+                label: "Percentage (%)",
+                data: percentages,
+                borderColor: "#10b981", // Emerald-500
+                borderDash: [5, 5],
+                borderWidth: 2,
+                pointRadius: 4,
+                fill: false,
+                tension: 0.3,
+                yAxisID: "y1",
+              },
+            ],
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: {
+              mode: "index",
+              intersect: false,
+            },
+            plugins: {
+              legend: {
+                position: "top",
+                labels: { boxWidth: 12, font: { size: 11, family: "Inter" } },
+              },
+              tooltip: {
+                padding: 8,
+                titleFont: { size: 12, weight: "bold" },
+                bodyFont: { size: 11 },
+              },
+            },
+            scales: {
+              y: {
+                type: "linear",
+                display: true,
+                position: "left",
+                title: { display: true, text: "Net Score", font: { size: 10 } },
+                grid: { color: "rgba(226, 232, 240, 0.6)" },
+              },
+              y1: {
+                type: "linear",
+                display: true,
+                position: "right",
+                min: 0,
+                max: 100,
+                title: {
+                  display: true,
+                  text: "Percentage (%)",
+                  font: { size: 10 },
+                },
+                grid: { drawOnChartArea: false },
+              },
+              x: {
+                grid: { display: false },
+                ticks: { font: { size: 11 } },
+              },
+            },
+          },
+        });
+      }
+
+      // Layout is applied directly with inline styles so it never depends on
+      // Tailwind's responsive variants being generated correctly.
+      function applyResponsiveLayout() {
+        const ml = document.getElementById("main-layout");
+        const qp = document.getElementById("question-panel");
+        const pal = document.getElementById("palette-panel");
+        if (!ml || !pal) return;
+        const w = window.innerWidth;
+        const sideBySide = w >= 600; // horizontal from 600px CSS width upward
+        if (sideBySide) {
+          const palWidth = w >= 1000 ? 320 : 260;
+          ml.style.flexDirection = "row";
+          ml.style.alignItems = "flex-start";
+          pal.style.width = palWidth + "px";
+          pal.style.flex = "0 0 " + palWidth + "px";
+          if (qp) {
+            qp.style.minWidth = "0";
+            qp.style.flex = "1 1 0%";
+          }
+        } else {
+          ml.style.flexDirection = "column";
+          ml.style.alignItems = "stretch";
+          pal.style.width = "100%";
+          pal.style.flex = "0 0 auto";
+        }
+      }
+
+      let __booted = false;
+      function bootstrap() {
+        if (__booted) return;
+        __booted = true;
+        try {
+          initQuiz();
+          applyResponsiveLayout();
+          console.log(
+            "UKPSC Test Engine: viewport width = " + window.innerWidth + "px",
+          );
+        } catch (e) {
+          showBootError("<b>Startup error:</b> " + e.message);
+          console.error("UKPSC Test Engine failed to start:", e);
+        }
+        window.addEventListener("resize", applyResponsiveLayout);
+      }
+      // Start as soon as the DOM is ready (does not wait on the CDN scripts),
+      // with a load-event safety net.
+      window.addEventListener("DOMContentLoaded", bootstrap);
+      document.addEventListener("keydown", function (e) {
+        const inTest =
+          !document.getElementById("main-layout").classList.contains("hidden") &&
+          !singleQuestionMode &&
+          !reviewMode;
+        const typing =
+          e.target &&
+          (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA");
+        if (inTest && !typing && (e.key === "p" || e.key === "P")) {
+          e.preventDefault();
+          togglePause();
+          return;
+        }
+        if ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K")) {
+          e.preventDefault();
+          toggleSearchModal();
+        }
+      });
+      window.addEventListener("load", function () {
+        bootstrap();
+        try { syncPaperCounts(); } catch (e) {}
+        try { buildCaHub(); } catch (e) {}
+      });
+    </script>
+  </body>
+</html>
