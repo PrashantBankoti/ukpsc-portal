@@ -238,16 +238,7 @@
             <optgroup label="📘 Parikshavani Compendium (chapter-wise)">
               <option value="paperPV" class="bg-indigo-800 text-white font-medium">PARIKSHAVANI: 17th Edition — 988 Qs, 16 chapters</option>
             </optgroup>
-<optgroup label="🤖 AI Mocks (AI-generated, unverified)">
-              <option value="paper49" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Precision Mock (newest)</option> 
-              <option value="paper50" class="bg-indigo-800 text-white font-medium">MOCK: Uttarakhand Focus (100 UK + 50 general)</option> 
-              <option value="paper51" class="bg-indigo-800 text-white font-medium">MOCK: Precision Mock 2 (harder)</option> 
-              <option value="paper52" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 29 Nov 2026 Target (150 Qs)</option> 
-              <option value="paper53" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Pattern (150 Qs)</option>
-              <option value="paper54" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Examiner-Trap (150 Qs)</option>
-              <option value="paper55" class="bg-indigo-800 text-white font-medium">MOCK: Upper PCS 2026 Commission Draft (150 Qs)</option>
-            </optgroup>
-            <optgroup label="📋 Sectional & Other Mocks">
+<optgroup label="📋 Sectional & Other Mocks">
               <option value="paper2" class="bg-indigo-800 text-white font-medium">MOCK: Uttarakhand History (sectional)</option>
               <option value="paper6" class="bg-indigo-800 text-white font-medium">MOCK: ARO/RO Nainital HC (200 questions)</option>
             </optgroup>
@@ -360,27 +351,14 @@
             </optgroup>
 
             <optgroup
-              label="📑 ARO / RO (Review Officer & Assistant Review Officer)"
+              label="📑 RO / ARO — all papers (Prelims &amp; Mains)"
               class="bg-slate-900 text-indigo-300 font-bold"
             >
-              <option
-                value="paperARO2023"
-                class="bg-indigo-800 text-white font-medium"
-              >
-                RO/ARO Prelims 2023 (17 Dec)
-              </option>
-              <option
-                value="paperARO2022"
-                class="bg-indigo-800 text-white font-medium"
-              >
-                RO/ARO Prelims 2022 (27 Mar)
-              </option>
-              <option
-                value="paperARO2021"
-                class="bg-indigo-800 text-white font-medium"
-              >
-                RO/ARO Prelims 2021
-              </option>
+              <option value="paperECRO_pre2025">Prelims 2025 — EC RO (150 Qs)</option>
+              <option value="paperARO_mains2025">Mains 2025 — EC RO General Studies (200 Qs)</option>
+              <option value="paperARO2023">Prelims 2023 — RO/ARO (150 Qs)</option>
+              <option value="paperARO2022">Prelims 2022 — RO/ARO (200 Qs)</option>
+              <option value="paperARO2021">Prelims 2021 — RO/ARO (150 Qs)</option>
             </optgroup>
             <optgroup
               label="🇮🇳 Indian GS (Subject-wise PYQs)"
@@ -2563,28 +2541,29 @@
               .replace(/&/g, "&amp;")
               .replace(/</g, "&lt;")
               .replace(/>/g, "&gt;");
+          const hasLabel = (t) => /^([A-Z]\.|\d+\.|[IVX]+\.|[SC]\d+\.)\s/.test(String(t).trim());
           const colL = q.lists.left
             .map(
               (t, i) =>
-                '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
-                String.fromCharCode(65 + i) +
-                '.</span><span class="text-slate-800">' +
-                esc(t) +
-                "</span></div>",
+                hasLabel(t)
+                  ? '<div class="flex gap-2"><span class="text-slate-800">' + esc(String(t).trim()) + "</span></div>"
+                  : '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
+                    String.fromCharCode(65 + i) +
+                    '.</span><span class="text-slate-800">' + esc(t) + "</span></div>",
             )
             .join("");
-          const colR = q.lists.right
+          const colR = (q.lists.right || [])
             .map(
               (t, i) =>
-                '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
-                (i + 1) +
-                '.</span><span class="text-slate-800">' +
-                esc(t) +
-                "</span></div>",
+                hasLabel(t)
+                  ? '<div class="flex gap-2"><span class="text-slate-800">' + esc(String(t).trim()) + "</span></div>"
+                  : '<div class="flex gap-2"><span class="font-semibold text-indigo-700 shrink-0">' +
+                    (i + 1) +
+                    '.</span><span class="text-slate-800">' + esc(t) + "</span></div>",
             )
             .join("");
           listsEl.innerHTML =
-            '<div class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:text-base rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">' +
+            '<div class="grid ' + ((q.lists.right && q.lists.right.length) ? "grid-cols-2" : "grid-cols-1") + ' gap-x-6 gap-y-2 text-sm sm:text-base rounded-xl border border-slate-200 bg-slate-50/60 p-3 sm:p-4">' +
             '<div class="space-y-2">' +
             colL +
             "</div>" +
@@ -4504,6 +4483,9 @@
         try { syncPaperCounts(); } catch (e) {}
         try { buildCaHub(); } catch (e) {}
       });
+
     </script>
-  </body>
+  
+
+</body>
 </html>
